@@ -1,0 +1,6 @@
+{
+  "mode": "standard",
+  "branching": "direct",
+  "commit_scope": "phase",
+  "parallel_waves": true
+}
