@@ -1,0 +1,978 @@
+[
+  {
+    "href": "https://www.tanishq.co.in/shop/gold-coin?lang=en_IN",
+    "text": "Festive offer is live!"
+  },
+  {
+    "href": "https://tanishq.com/",
+    "text": "Go To USA Website"
+  },
+  {
+    "href": "https://www.tanishq.co.in",
+    "text": ".pagetypeaction { display: none !important; }"
+  },
+  {
+    "href": "https://www.tanishq.co.in/natural-diamonds?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://stores.tanishq.co.in/",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/help-faqs.html",
+    "text": "Contact Us"
+  },
+  {
+    "href": "https://www.tanishq.co.in/cart?lang=en_IN",
+    "text": "0"
+  },
+  {
+    "href": "/shop/jewellery?lang=en_IN",
+    "text": "All Jewellery"
+  },
+  {
+    "href": "/shop/earring?lang=en_IN",
+    "text": "Earrings"
+  },
+  {
+    "href": "/shop/pendants?lang=en_IN",
+    "text": "Pendants"
+  },
+  {
+    "href": "/shop/finger-rings?lang=en_IN",
+    "text": "Finger Rings"
+  },
+  {
+    "href": "/shop/mangalsutra?lang=en_IN",
+    "text": "Mangalsutra"
+  },
+  {
+    "href": "/shop/chains?lang=en_IN",
+    "text": "Chains"
+  },
+  {
+    "href": "/shop/nosepins?lang=en_IN",
+    "text": "Nose Pin"
+  },
+  {
+    "href": "/shop/necklaces?lang=en_IN",
+    "text": "Necklaces"
+  },
+  {
+    "href": "/shop/necklace-set?lang=en_IN",
+    "text": "Necklace Set"
+  },
+  {
+    "href": "/shop/bangles?lang=en_IN",
+    "text": "Bangles"
+  },
+  {
+    "href": "/shop/bracelets?lang=en_IN",
+    "text": "Bracelets"
+  },
+  {
+    "href": "/shop/pendants-and-earring-set?lang=en_IN",
+    "text": "Pendants &amp; Earring Set"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN",
+    "text": "View All"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diwali-jewellery?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "text": "&lt;25K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "text": "25K-50K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "text": "50K-1L"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "text": "1L &amp; Above"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "text": "Office Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "text": "Modern Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "text": "Casual Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "text": "Traditional Wear"
+  },
+  {
+    "href": "/shop/womens-jewellery?lang=en_IN",
+    "text": "Women"
+  },
+  {
+    "href": "/shop/mens-jewellery?lang=en_IN",
+    "text": "Men"
+  },
+  {
+    "href": "/shop/kids-jewellery?lang=en_IN",
+    "text": "Kids &amp; Teens"
+  },
+  {
+    "href": "https://www.tanishq.co.in/gold?lang=en_IN",
+    "text": "Explore Now"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN",
+    "text": "All Gold"
+  },
+  {
+    "href": "/shop/gold-bangles?lang=en_IN",
+    "text": "Gold Bangles"
+  },
+  {
+    "href": "/shop/gold-bracelets?lang=en_IN",
+    "text": "Gold Bracelets"
+  },
+  {
+    "href": "/shop/gold-earrings?lang=en_IN",
+    "text": "Gold Earrings"
+  },
+  {
+    "href": "/shop/gold-chains?lang=en_IN",
+    "text": "Gold Chains"
+  },
+  {
+    "href": "/shop/gold-pendants?lang=en_IN",
+    "text": "Gold Pendants"
+  },
+  {
+    "href": "/shop/gold-finger-rings?lang=en_IN",
+    "text": "Gold Rings"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold-engagement-rings?lang=en_IN",
+    "text": "Gold Engagement Rings"
+  },
+  {
+    "href": "/shop/gold-necklaces?lang=en_IN",
+    "text": "Gold Necklaces"
+  },
+  {
+    "href": "/shop/gold-nosepins?lang=en_IN",
+    "text": "Gold Nose Pins"
+  },
+  {
+    "href": "/shop/gold-kada?lang=en_IN",
+    "text": "Gold Kadas"
+  },
+  {
+    "href": "/shop/gold-mangalsutra?lang=en_IN",
+    "text": "Gold Mangalsutras"
+  },
+  {
+    "href": "https://www.tanishq.co.in/rivaah?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "text": "&lt;25K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "text": "25K - 50K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "text": "50K - 1L"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "text": "1L &amp; Above"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "text": "Office Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "text": "Modern Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "text": "Casual Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "text": "Traditional Wear"
+  },
+  {
+    "href": "/shop/1-gram?lang=en_IN",
+    "text": "1 Gram"
+  },
+  {
+    "href": "/shop/2-gram?lang=en_IN",
+    "text": "2 Gram"
+  },
+  {
+    "href": "/shop/4-gram?lang=en_IN",
+    "text": "4 Gram"
+  },
+  {
+    "href": "/shop/5-gram?lang=en_IN",
+    "text": "5 Gram"
+  },
+  {
+    "href": "/shop/8-gram?lang=en_IN",
+    "text": "8 Gram"
+  },
+  {
+    "href": "/shop/10-gram?lang=en_IN",
+    "text": "10 Gram"
+  },
+  {
+    "href": "/shop/25-gram?lang=en_IN",
+    "text": "25 Gram"
+  },
+  {
+    "href": "/shop/50-gram?lang=en_IN",
+    "text": "50 Gram"
+  },
+  {
+    "href": "/shop/mens-bracelets?lang=en_IN",
+    "text": "Men's Bracelets"
+  },
+  {
+    "href": "/shop/mens-chains?lang=en_IN",
+    "text": "Men's Chains"
+  },
+  {
+    "href": "/shop/mens-engagement-ring?lang=en_IN",
+    "text": "Men's Engagement Rings"
+  },
+  {
+    "href": "/shop/mens-kadas?lang=en_IN",
+    "text": "Men's Kadas"
+  },
+  {
+    "href": "/shop/mens-pendants?lang=en_IN",
+    "text": "Men's Pendants"
+  },
+  {
+    "href": "/shop/gold-mens-rings?lang=en_IN",
+    "text": "Men's Rings"
+  },
+  {
+    "href": "/shop/rose?lang=en_IN",
+    "text": "Rose"
+  },
+  {
+    "href": "/shop/white?lang=en_IN",
+    "text": "White"
+  },
+  {
+    "href": "/shop/yellow?lang=en_IN",
+    "text": "Yellow"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN",
+    "text": "All Diamond"
+  },
+  {
+    "href": "/shop/diamond-bangles?lang=en_IN",
+    "text": "Diamond Bangles"
+  },
+  {
+    "href": "/shop/diamond-bracelets?lang=en_IN",
+    "text": "Diamond Bracelets"
+  },
+  {
+    "href": "/shop/diamond-earrings?lang=en_IN",
+    "text": "Diamond Earrings"
+  },
+  {
+    "href": "/shop/diamond-finger-rings?lang=en_IN",
+    "text": "Diamond Rings"
+  },
+  {
+    "href": "/shop/diamond-mangalsutra?lang=en_IN",
+    "text": "Diamond Mangalsutra"
+  },
+  {
+    "href": "/shop/diamond-necklace-set?lang=en_IN",
+    "text": "Diamond Necklace Set"
+  },
+  {
+    "href": "/shop/diamond-necklaces?lang=en_IN",
+    "text": "Diamond Necklaces"
+  },
+  {
+    "href": "/shop/diamond-nosepins?lang=en_IN",
+    "text": "Diamond Nose Pins"
+  },
+  {
+    "href": "/shop/diamond-pendants?lang=en_IN",
+    "text": "Diamond Pendants"
+  },
+  {
+    "href": "https://www.tanishq.co.in/natural-diamonds?lang=en_IN#diamondExpierienceSection",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "text": "&lt;25K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "text": "25K - 50K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "text": "50K - 1L"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "text": "1L &amp; Above"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "text": "Office Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "text": "Modern Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "text": "Casual Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "text": "Traditional Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=gender&amp;prefv1=Women",
+    "text": "Women"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=gender&amp;prefv1=Men",
+    "text": "Men"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=gender&amp;prefv1=Kids",
+    "text": "Kids &amp; Teens"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/earring?lang=en_IN",
+    "text": "All Earrings"
+  },
+  {
+    "href": "/shop/drop-earrings?lang=en_IN",
+    "text": "Drop &amp; Danglers"
+  },
+  {
+    "href": "/shop/hoop-earrings?lang=en_IN",
+    "text": "Hoop &amp; Huggies"
+  },
+  {
+    "href": "/shop/jhumka-earrings?lang=en_IN",
+    "text": "Jhumkas"
+  },
+  {
+    "href": "/shop/stud-earrings?lang=en_IN",
+    "text": "Studs &amp; Tops"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/solitaire?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "/shop/earring-under-25000?lang=en_IN",
+    "text": "&lt;25K"
+  },
+  {
+    "href": "/shop/earring-25000-to-50000?lang=en_IN",
+    "text": "25K-50K"
+  },
+  {
+    "href": "/shop/earring-50000-to-100000?lang=en_IN",
+    "text": "50K-1L"
+  },
+  {
+    "href": "/shop/earring-above-100000?lang=en_IN",
+    "text": "1L &amp; Above"
+  },
+  {
+    "href": "/shop/office-wear-earring?lang=en_IN",
+    "text": "Office Wear"
+  },
+  {
+    "href": "/shop/modern-wear-earring?lang=en_IN",
+    "text": "Modern Wear"
+  },
+  {
+    "href": "/shop/casual-earrings?lang=en_IN",
+    "text": "Casual Wear"
+  },
+  {
+    "href": "/shop/traditional-earrings?lang=en_IN",
+    "text": "Traditional Wear"
+  },
+  {
+    "href": "/shop/women-earrings?lang=en_IN",
+    "text": "Women's Earrings"
+  },
+  {
+    "href": "/shop/kids-earrings?lang=en_IN",
+    "text": "Kids &amp; Teens"
+  },
+  {
+    "href": "/shop/diamond-metal?lang=en_IN",
+    "text": "Diamond"
+  },
+  {
+    "href": "/shop/gold-metal?lang=en_IN",
+    "text": "Gold"
+  },
+  {
+    "href": "/shop/platinum-metal?lang=en_IN",
+    "text": "Platinum Metal"
+  },
+  {
+    "href": "/shop/rose-gold?lang=en_IN",
+    "text": "Rose Gold"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN",
+    "text": "Dailywear Jewellery"
+  },
+  {
+    "href": "/shop/dailywear-chains?lang=en_IN",
+    "text": "Dailywear Chains"
+  },
+  {
+    "href": "/shop/dailywear-earrings?lang=en_IN",
+    "text": "Dailywear Earrings"
+  },
+  {
+    "href": "/shop/dailywear-finger-rings?lang=en_IN",
+    "text": "Dailywear Rings"
+  },
+  {
+    "href": "/shop/dailywear-mangalsutra?lang=en_IN",
+    "text": "Dailywear Mangalsutra"
+  },
+  {
+    "href": "/shop/dailywear-pendants?lang=en_IN",
+    "text": "Dailywear Pendants"
+  },
+  {
+    "href": "https://www.tanishq.co.in/under-50k?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "text": "&lt;25K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "text": "25K - 50K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "text": "50K - 1L"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "text": "1L &amp; Above"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "text": "Office Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "text": "Modern Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "text": "Casual Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "text": "Traditional Wear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=gender&amp;prefv1=Women",
+    "text": "Women"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/mens-jewellery?lang=en_IN",
+    "text": "Men"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/kids-jewellery?lang=en_IN",
+    "text": "Kids &amp; Teens"
+  },
+  {
+    "href": "/shop/gemstone?lang=en_IN",
+    "text": "Gemstone"
+  },
+  {
+    "href": "/shop/gemstone-earrings?lang=en_IN",
+    "text": "Gemstone Earrings"
+  },
+  {
+    "href": "/shop/gemstone-pendants?lang=en_IN",
+    "text": "Gemstone Pendants"
+  },
+  {
+    "href": "/shop/gemstone-rings?lang=en_IN",
+    "text": "Gemstone Rings"
+  },
+  {
+    "href": "/shop/emerald-stone?lang=en_IN",
+    "text": "Emerald Stone"
+  },
+  {
+    "href": "/shop/ruby?lang=en_IN",
+    "text": "Ruby"
+  },
+  {
+    "href": "https://www.tanishq.co.in/gemstone?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN",
+    "text": "All Rivaah"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Necklace%20Set",
+    "text": "Wedding Choker"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Haram",
+    "text": "Wedding Haram"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Bangle",
+    "text": "Wedding Bangles"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Diamond%20Jewellery",
+    "text": "Wedding Diamond"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Mangalsutra",
+    "text": "Wedding Mangalsutra"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Others",
+    "text": "Accessories"
+  },
+  {
+    "href": "/rivaah/bengali?lang=en_IN",
+    "text": "Bengali Bride"
+  },
+  {
+    "href": "/rivaah/bihari?lang=en_IN",
+    "text": "Bihari Bride"
+  },
+  {
+    "href": "/rivaah/gujarati?lang=en_IN",
+    "text": "Gujarati Bride"
+  },
+  {
+    "href": "https://www.tanishq.co.in/rivaah/kannada?lang=en_IN",
+    "text": "Kannada Bride"
+  },
+  {
+    "href": "https://www.tanishq.co.in/rivaah/marathi?lang=en_IN",
+    "text": "Marathi Bride"
+  },
+  {
+    "href": "https://www.tanishq.co.in/rivaah/marwari?lang=en_IN",
+    "text": "Marwari Bride"
+  },
+  {
+    "href": "/rivaah/metro?lang=en_IN",
+    "text": "Metro Bride"
+  },
+  {
+    "href": "https://www.tanishq.co.in/rivaah/tamil?lang=en_IN",
+    "text": "Tamil Bride"
+  },
+  {
+    "href": "https://www.tanishq.co.in/rivaah/telugu?lang=en_IN",
+    "text": "Telugu Bride"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Gold%20Jewellery",
+    "text": "Plain Gold"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Plain%20Jewellery%20with%20Stones",
+    "text": "Plain Jewellery With Stones"
+  },
+  {
+    "href": "/shop/glass-kundan?lang=en_IN",
+    "text": "Glass Kundan"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Jewellery%20with%20Gemstones",
+    "text": "Jewellery With Gemstones"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/romance-of-polki?lang=en_IN",
+    "text": "Polki"
+  },
+  {
+    "href": "/shop/rivaah-kannada?lang=en_IN",
+    "text": "Rivaah Kannada"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN",
+    "text": "Her"
+  },
+  {
+    "href": "https://www.tanishq.co.in/gifting?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/product/tanishq-gift-card-GCTanishq.html?lang=en_IN",
+    "text": "Tanishq Gift Card"
+  },
+  {
+    "href": "https://www.tanishq.co.in/product/tanishq-e-gift-card-eGCTanishq.html?lang=en_IN",
+    "text": "Tanishq E-Gift Card"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "text": "&lt;25K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "text": "25K - 50K"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "text": "50K - 1L"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "text": "1L &amp; Above"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/traditional-touch?lang=en_IN",
+    "text": "Wedding"
+  },
+  {
+    "href": "/shop/birthday?lang=en_IN",
+    "text": "Birthday"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/birthday?lang=en_IN",
+    "text": "Anniversary"
+  },
+  {
+    "href": "/shop/auspicious?lang=en_IN",
+    "text": "Auspicious"
+  },
+  {
+    "href": "https://www.titancorporategifting.com/enquiry/",
+    "text": "Titan Corporate Gifting"
+  },
+  {
+    "href": "/under-50k?lang=en_IN",
+    "text": "Under 50K"
+  },
+  {
+    "href": "/exchange?lang=en_IN",
+    "text": "Gold Exchange"
+  },
+  {
+    "href": "/shop/elan?lang=en_IN",
+    "text": "Elan"
+  },
+  {
+    "href": "/shop/konkonkotha?lang=en_IN",
+    "text": "KonkonKotha"
+  },
+  {
+    "href": "/shop/kundan-stories?lang=en_IN",
+    "text": "Kundan Stories"
+  },
+  {
+    "href": "/rivaah/maithili?lang=en_IN",
+    "text": "Maithili"
+  },
+  {
+    "href": "/shop/unbound?lang=en_IN",
+    "text": "Unbound"
+  },
+  {
+    "href": "https://www.tanishq.co.in/thejoyofdressing?lang=en_IN",
+    "text": "Joy Of Dressing"
+  },
+  {
+    "href": "/shop/nav-raani?lang=en_IN",
+    "text": "Nav-raani"
+  },
+  {
+    "href": "/shop/glamdays?lang=en_IN",
+    "text": "GlamDays"
+  },
+  {
+    "href": "/digigold/home",
+    "text": "Digital Gold"
+  },
+  {
+    "href": "https://www.tanishqgoldenharvest.co.in/online/home",
+    "text": "Golden Harvest"
+  },
+  {
+    "href": "https://www.tanishq.co.in/gold-rate.html?lang=en_IN",
+    "text": "Gold Rate"
+  },
+  {
+    "href": "https://www.tanishq.co.in/mia?lang=en_IN",
+    "text": "Mia"
+  },
+  {
+    "href": "https://www.tanishq.co.in/tata-neu.html?lang=en_IN",
+    "text": "Tata NeuPass"
+  },
+  {
+    "href": "https://blog.tanishq.co.in/",
+    "text": "Blogs"
+  },
+  {
+    "href": "https://www.tanishq.co.in/book-an-appointment?lang=en_IN",
+    "text": "Book An Appointment"
+  },
+  {
+    "href": "https://www.tanishq.co.in/find-jewellery-care-guide.html?lang=en_IN",
+    "text": "Jewellery Care Guide"
+  },
+  {
+    "href": "https://www.tanishq.co.in/find-your-ring-size.html?lang=en_IN",
+    "text": "Ring Size Guide"
+  },
+  {
+    "href": "https://www.zoya.in/",
+    "text": "Zoya"
+  },
+  {
+    "href": "https://www.miabytanishq.com/",
+    "text": "Mia"
+  },
+  {
+    "href": "https://www.titan.co.in/",
+    "text": "Titan"
+  },
+  {
+    "href": "https://www.fastrack.in/",
+    "text": "Fastrack"
+  },
+  {
+    "href": "https://www.sonatawatches.in/",
+    "text": "Sonata"
+  },
+  {
+    "href": "https://www.taneira.com/",
+    "text": "Taneira"
+  },
+  {
+    "href": "https://www.titaneyeplus.com/",
+    "text": "Titan Eye+"
+  },
+  {
+    "href": "https://www.skinn.in/",
+    "text": "Skinn"
+  },
+  {
+    "href": "https://www.irth.in/",
+    "text": "Irth"
+  },
+  {
+    "href": "/shop/gold?lang=en_IN",
+    "text": "Gold"
+  },
+  {
+    "href": "/shop/gold-coin?lang=en_IN",
+    "text": "Gold Coin"
+  },
+  {
+    "href": "/shop/diamond?lang=en_IN",
+    "text": "Diamond"
+  },
+  {
+    "href": "/gemstone?lang=en_IN",
+    "text": "Gemstone"
+  },
+  {
+    "href": "/rivaah?lang=en_IN",
+    "text": "Wedding"
+  },
+  {
+    "href": "/shop/community?lang=en_IN",
+    "text": "Community"
+  },
+  {
+    "href": "/shop/gift-card?lang=en_IN",
+    "text": "Gift Card"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/the-joy-of-dressing?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/adhyantara?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/exchange?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/festive-picks?lang=en_IN",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/offers-terms-and-conditions.html?lang=en_IN",
+    "text": "Terms &amp; Conditions applied"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/auspicious?lang=en_IN",
+    "text": "Auspicious Occasion"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/origami-edit?lang=en_IN",
+    "text": "Origami Edit"
+  },
+  {
+    "href": "https://www.tanishq.co.in/diamonds?lang=en_IN",
+    "text": "Diamond"
+  },
+  {
+    "href": "https://www.tanishq.co.in/dailywear?lang=en_IN",
+    "text": "Dailywear"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/silver-idols?lang=en_IN",
+    "text": "Silver Idols"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/station-mangalsutra?lang=en_IN",
+    "text": "Station Mangalsutra"
+  },
+  {
+    "href": "https://www.tanishq.co.in/shop/womens-jewellery?lang=en_IN",
+    "text": "Women Jewellery"
+  },
+  {
+    "href": "https://www.tanishq.co.in/jewellery-care-guide.html?lang=en_IN",
+    "text": "Jewellery Guide"
+  },
+  {
+    "href": "https://play.google.com/store/apps/details?id=com.titancompany.tanishqapp&amp;pli=1#cm_sp=Homepage-_-footer-_-AndroidAppLogo",
+    "text": ""
+  },
+  {
+    "href": "https://apps.apple.com/in/app/tanishq-a-tata-product/id1494086207#cm_sp=Homepage-_-footer-_-IOSApp",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/delivery-information.html?lang=en_IN",
+    "text": "Delivery Information"
+  },
+  {
+    "href": "https://www.tanishq.co.in/international-shipping.html?lang=en_IN",
+    "text": "International Shipping"
+  },
+  {
+    "href": "https://www.tanishq.co.in/payment-options.html?lang=en_IN",
+    "text": "Payment Options"
+  },
+  {
+    "href": "https://www.tanishq.co.in/order/track?lang=en_IN",
+    "text": "Track your Order"
+  },
+  {
+    "href": "https://www.tanishq.co.in/returns.html?lang=en_IN",
+    "text": "Returns"
+  },
+  {
+    "href": "https://stores.tanishq.co.in",
+    "text": "Find a Store"
+  },
+  {
+    "href": "https://privacyportal-in.onetrust.com/webform/53ec83ca-0693-46f3-a55b-110c3f8f5a64/b60de04c-c244-4b66-8c64-38efbe992709",
+    "text": "Exercise Your Rights"
+  },
+  {
+    "href": "https://www.tanishq.co.in/help-faqs.html?lang=en_IN",
+    "text": "Help &amp; FAQs"
+  },
+  {
+    "href": "https://www.tanishq.co.in/about-tanishq?lang=en_IN",
+    "text": "About Tanishq"
+  },
+  {
+    "href": "https://www.tanishq.co.in/cookie-policy.html?lang=en_IN",
+    "text": "Cookie Policy"
+  },
+  {
+    "href": "tel:18002966677",
+    "text": "1800-296-6677"
+  },
+  {
+    "href": "mailto:customercare@tataneu.com",
+    "text": "-->"
+  },
+  {
+    "href": "https://api.whatsapp.com/send?phone=8147349242&amp;amp;text=Hi, Can I connect with Tanishq customer care!&amp;amp;tex",
+    "text": "+91 8147349242"
+  },
+  {
+    "href": "mailto:ecomsupport@titan.co.in",
+    "text": ""
+  },
+  {
+    "href": "https://www.tanishq.co.in/cyber-security-policy.html?lang=en_IN",
+    "text": "Cyber Security Policy"
+  },
+  {
+    "href": "https://www.tanishq.co.in/terms-and-conditions.html?lang=en_IN",
+    "text": "Terms &amp; Conditions"
+  },
+  {
+    "href": "https://www.tanishq.co.in/privacy-notice.html?lang=en_IN",
+    "text": "Privacy Notice"
+  },
+  {
+    "href": "https://www.tanishq.co.in/disclaimer.html?lang=en_IN",
+    "text": "Disclaimer"
+  },
+  {
+    "href": "https://www.tanishq.co.in/cookie-policy.html",
+    "text": "Cookie Policy."
+  },
+  {
+    "href": "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "text": "More information"
+  },
+  {
+    "href": "https://www.onetrust.com/solutions/consent-and-preferences/",
+    "text": ""
+  }
+]

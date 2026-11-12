@@ -26,3 +26,4 @@ Based on the extracted design references (`Landing-page`, `gold`, `diamond`, `di
 4. **Diamond Jewellery Showcase:** Specialized diamond catalog with cut/clarity/carat filtering, solitaire selectors, and sparkle/zoom previews.
 5. **Product Detail Page (PDP):** Image zoom carousel, metal purity & diamond certification breakdown, price breakdown, size guide, pincode delivery checker, and "Add to Cart" / "Buy Now".
 6. **Cart, Wishlist & Checkout Simulation:** Interactive drawer/modal cart, persistent state, discount coupons, and simulated order placement summary.
+

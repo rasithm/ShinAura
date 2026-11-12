@@ -40,3 +40,4 @@
   - Verify mobile and tablet responsiveness across all views.
   - Conduct visual audit against design tokens and UX consistency.
   - Verify production build with Vite (`npm run build`).
+

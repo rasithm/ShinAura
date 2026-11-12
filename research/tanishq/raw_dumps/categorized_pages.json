@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "PLP-001",
+    "pageName": "Festive offer is live!",
+    "url": "https://www.tanishq.co.in/shop/gold-coin?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-001",
+    "pageName": "Go To USA Website",
+    "url": "https://tanishq.com/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "HOME-001",
+    "pageName": ".pagetypeaction { display: none !important; }",
+    "url": "https://www.tanishq.co.in",
+    "pageType": "Homepage",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Inspected (DOM Dumped)",
+    "priority": "High"
+  },
+  {
+    "id": "COLLECTION-001",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/natural-diamonds?lang=en_IN",
+    "pageType": "Campaign / Collection Landing Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "LOCATOR-001",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://stores.tanishq.co.in/",
+    "pageType": "Store Locator",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "CMS-001",
+    "pageName": "Contact Us",
+    "url": "https://www.tanishq.co.in/help-faqs.html",
+    "pageType": "Informational / CMS Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "CART-001",
+    "pageName": "0",
+    "url": "https://www.tanishq.co.in/cart?lang=en_IN",
+    "pageType": "Shopping Cart",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-002",
+    "pageName": "All Jewellery",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-003",
+    "pageName": "Earrings",
+    "url": "https://www.tanishq.co.in/shop/earring?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-004",
+    "pageName": "Pendants",
+    "url": "https://www.tanishq.co.in/shop/pendants?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-005",
+    "pageName": "Finger Rings",
+    "url": "https://www.tanishq.co.in/shop/finger-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-006",
+    "pageName": "Mangalsutra",
+    "url": "https://www.tanishq.co.in/shop/mangalsutra?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-007",
+    "pageName": "Chains",
+    "url": "https://www.tanishq.co.in/shop/chains?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-008",
+    "pageName": "Nose Pin",
+    "url": "https://www.tanishq.co.in/shop/nosepins?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-009",
+    "pageName": "Necklaces",
+    "url": "https://www.tanishq.co.in/shop/necklaces?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-010",
+    "pageName": "Necklace Set",
+    "url": "https://www.tanishq.co.in/shop/necklace-set?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-011",
+    "pageName": "Bangles",
+    "url": "https://www.tanishq.co.in/shop/bangles?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-012",
+    "pageName": "Bracelets",
+    "url": "https://www.tanishq.co.in/shop/bracelets?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-013",
+    "pageName": "Pendants &amp; Earring Set",
+    "url": "https://www.tanishq.co.in/shop/pendants-and-earring-set?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-014",
+    "pageName": "View All",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-015",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/shop/diwali-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-016",
+    "pageName": "&lt;25K",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-017",
+    "pageName": "25K-50K",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-018",
+    "pageName": "50K-1L",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-019",
+    "pageName": "1L &amp; Above",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-020",
+    "pageName": "Office Wear",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-021",
+    "pageName": "Modern Wear",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-022",
+    "pageName": "Casual Wear",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-023",
+    "pageName": "Traditional Wear",
+    "url": "https://www.tanishq.co.in/shop/jewellery?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-024",
+    "pageName": "Women",
+    "url": "https://www.tanishq.co.in/shop/womens-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-025",
+    "pageName": "Men",
+    "url": "https://www.tanishq.co.in/shop/mens-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-026",
+    "pageName": "Kids &amp; Teens",
+    "url": "https://www.tanishq.co.in/shop/kids-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-002",
+    "pageName": "Explore Now",
+    "url": "https://www.tanishq.co.in/gold?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-027",
+    "pageName": "All Gold",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-028",
+    "pageName": "Gold Bangles",
+    "url": "https://www.tanishq.co.in/shop/gold-bangles?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-029",
+    "pageName": "Gold Bracelets",
+    "url": "https://www.tanishq.co.in/shop/gold-bracelets?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-030",
+    "pageName": "Gold Earrings",
+    "url": "https://www.tanishq.co.in/shop/gold-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-031",
+    "pageName": "Gold Chains",
+    "url": "https://www.tanishq.co.in/shop/gold-chains?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-032",
+    "pageName": "Gold Pendants",
+    "url": "https://www.tanishq.co.in/shop/gold-pendants?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-033",
+    "pageName": "Gold Rings",
+    "url": "https://www.tanishq.co.in/shop/gold-finger-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-034",
+    "pageName": "Gold Engagement Rings",
+    "url": "https://www.tanishq.co.in/shop/gold-engagement-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-035",
+    "pageName": "Gold Necklaces",
+    "url": "https://www.tanishq.co.in/shop/gold-necklaces?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-036",
+    "pageName": "Gold Nose Pins",
+    "url": "https://www.tanishq.co.in/shop/gold-nosepins?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-037",
+    "pageName": "Gold Kadas",
+    "url": "https://www.tanishq.co.in/shop/gold-kada?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-038",
+    "pageName": "Gold Mangalsutras",
+    "url": "https://www.tanishq.co.in/shop/gold-mangalsutra?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-003",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/rivaah?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-039",
+    "pageName": "&lt;25K",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-040",
+    "pageName": "25K - 50K",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-041",
+    "pageName": "50K - 1L",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-042",
+    "pageName": "1L &amp; Above",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-043",
+    "pageName": "Office Wear",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-044",
+    "pageName": "Modern Wear",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-045",
+    "pageName": "Casual Wear",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-046",
+    "pageName": "Traditional Wear",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-047",
+    "pageName": "1 Gram",
+    "url": "https://www.tanishq.co.in/shop/1-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-048",
+    "pageName": "2 Gram",
+    "url": "https://www.tanishq.co.in/shop/2-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-049",
+    "pageName": "4 Gram",
+    "url": "https://www.tanishq.co.in/shop/4-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-050",
+    "pageName": "5 Gram",
+    "url": "https://www.tanishq.co.in/shop/5-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-051",
+    "pageName": "8 Gram",
+    "url": "https://www.tanishq.co.in/shop/8-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-052",
+    "pageName": "10 Gram",
+    "url": "https://www.tanishq.co.in/shop/10-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-053",
+    "pageName": "25 Gram",
+    "url": "https://www.tanishq.co.in/shop/25-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-054",
+    "pageName": "50 Gram",
+    "url": "https://www.tanishq.co.in/shop/50-gram?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-055",
+    "pageName": "Men's Bracelets",
+    "url": "https://www.tanishq.co.in/shop/mens-bracelets?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-056",
+    "pageName": "Men's Chains",
+    "url": "https://www.tanishq.co.in/shop/mens-chains?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-057",
+    "pageName": "Men's Engagement Rings",
+    "url": "https://www.tanishq.co.in/shop/mens-engagement-ring?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-058",
+    "pageName": "Men's Kadas",
+    "url": "https://www.tanishq.co.in/shop/mens-kadas?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-059",
+    "pageName": "Men's Pendants",
+    "url": "https://www.tanishq.co.in/shop/mens-pendants?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-060",
+    "pageName": "Men's Rings",
+    "url": "https://www.tanishq.co.in/shop/gold-mens-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-061",
+    "pageName": "Rose",
+    "url": "https://www.tanishq.co.in/shop/rose?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-062",
+    "pageName": "White",
+    "url": "https://www.tanishq.co.in/shop/white?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-063",
+    "pageName": "Yellow",
+    "url": "https://www.tanishq.co.in/shop/yellow?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-064",
+    "pageName": "All Diamond",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-065",
+    "pageName": "Diamond Bangles",
+    "url": "https://www.tanishq.co.in/shop/diamond-bangles?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-066",
+    "pageName": "Diamond Bracelets",
+    "url": "https://www.tanishq.co.in/shop/diamond-bracelets?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-067",
+    "pageName": "Diamond Earrings",
+    "url": "https://www.tanishq.co.in/shop/diamond-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-068",
+    "pageName": "Diamond Rings",
+    "url": "https://www.tanishq.co.in/shop/diamond-finger-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-069",
+    "pageName": "Diamond Mangalsutra",
+    "url": "https://www.tanishq.co.in/shop/diamond-mangalsutra?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-070",
+    "pageName": "Diamond Necklace Set",
+    "url": "https://www.tanishq.co.in/shop/diamond-necklace-set?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-071",
+    "pageName": "Diamond Necklaces",
+    "url": "https://www.tanishq.co.in/shop/diamond-necklaces?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-072",
+    "pageName": "Diamond Nose Pins",
+    "url": "https://www.tanishq.co.in/shop/diamond-nosepins?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-073",
+    "pageName": "Diamond Pendants",
+    "url": "https://www.tanishq.co.in/shop/diamond-pendants?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "COLLECTION-002",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/natural-diamonds?lang=en_IN#diamondExpierienceSection",
+    "pageType": "Campaign / Collection Landing Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-074",
+    "pageName": "&lt;25K",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-075",
+    "pageName": "25K - 50K",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-076",
+    "pageName": "50K - 1L",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-077",
+    "pageName": "1L &amp; Above",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-078",
+    "pageName": "Office Wear",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-079",
+    "pageName": "Modern Wear",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-080",
+    "pageName": "Casual Wear",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-081",
+    "pageName": "Traditional Wear",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-082",
+    "pageName": "Women",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=gender&amp;prefv1=Women",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-083",
+    "pageName": "Men",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=gender&amp;prefv1=Men",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-084",
+    "pageName": "Kids &amp; Teens",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN&amp;prefn1=gender&amp;prefv1=Kids",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-085",
+    "pageName": "All Earrings",
+    "url": "https://www.tanishq.co.in/shop/earring?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-086",
+    "pageName": "Drop &amp; Danglers",
+    "url": "https://www.tanishq.co.in/shop/drop-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-087",
+    "pageName": "Hoop &amp; Huggies",
+    "url": "https://www.tanishq.co.in/shop/hoop-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-088",
+    "pageName": "Jhumkas",
+    "url": "https://www.tanishq.co.in/shop/jhumka-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-089",
+    "pageName": "Studs &amp; Tops",
+    "url": "https://www.tanishq.co.in/shop/stud-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-090",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/shop/solitaire?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-091",
+    "pageName": "&lt;25K",
+    "url": "https://www.tanishq.co.in/shop/earring-under-25000?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-092",
+    "pageName": "25K-50K",
+    "url": "https://www.tanishq.co.in/shop/earring-25000-to-50000?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-093",
+    "pageName": "50K-1L",
+    "url": "https://www.tanishq.co.in/shop/earring-50000-to-100000?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-094",
+    "pageName": "1L &amp; Above",
+    "url": "https://www.tanishq.co.in/shop/earring-above-100000?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-095",
+    "pageName": "Office Wear",
+    "url": "https://www.tanishq.co.in/shop/office-wear-earring?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-096",
+    "pageName": "Modern Wear",
+    "url": "https://www.tanishq.co.in/shop/modern-wear-earring?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-097",
+    "pageName": "Casual Wear",
+    "url": "https://www.tanishq.co.in/shop/casual-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-098",
+    "pageName": "Traditional Wear",
+    "url": "https://www.tanishq.co.in/shop/traditional-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-099",
+    "pageName": "Women's Earrings",
+    "url": "https://www.tanishq.co.in/shop/women-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-100",
+    "pageName": "Kids &amp; Teens",
+    "url": "https://www.tanishq.co.in/shop/kids-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-101",
+    "pageName": "Diamond",
+    "url": "https://www.tanishq.co.in/shop/diamond-metal?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-102",
+    "pageName": "Gold",
+    "url": "https://www.tanishq.co.in/shop/gold-metal?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-103",
+    "pageName": "Platinum Metal",
+    "url": "https://www.tanishq.co.in/shop/platinum-metal?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-104",
+    "pageName": "Rose Gold",
+    "url": "https://www.tanishq.co.in/shop/rose-gold?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-105",
+    "pageName": "Dailywear Jewellery",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-106",
+    "pageName": "Dailywear Chains",
+    "url": "https://www.tanishq.co.in/shop/dailywear-chains?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-107",
+    "pageName": "Dailywear Earrings",
+    "url": "https://www.tanishq.co.in/shop/dailywear-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-108",
+    "pageName": "Dailywear Rings",
+    "url": "https://www.tanishq.co.in/shop/dailywear-finger-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-109",
+    "pageName": "Dailywear Mangalsutra",
+    "url": "https://www.tanishq.co.in/shop/dailywear-mangalsutra?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-110",
+    "pageName": "Dailywear Pendants",
+    "url": "https://www.tanishq.co.in/shop/dailywear-pendants?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-004",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/under-50k?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-111",
+    "pageName": "&lt;25K",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-112",
+    "pageName": "25K - 50K",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-113",
+    "pageName": "50K - 1L",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-114",
+    "pageName": "1L &amp; Above",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-115",
+    "pageName": "Office Wear",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Office%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-116",
+    "pageName": "Modern Wear",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Modern%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-117",
+    "pageName": "Casual Wear",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Casual%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-118",
+    "pageName": "Traditional Wear",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=occasion&amp;prefv1=Traditional%20and%20Ethnic%20Wear",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-119",
+    "pageName": "Women",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN&amp;prefn1=gender&amp;prefv1=Women",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-120",
+    "pageName": "Men",
+    "url": "https://www.tanishq.co.in/shop/mens-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-121",
+    "pageName": "Kids &amp; Teens",
+    "url": "https://www.tanishq.co.in/shop/kids-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-122",
+    "pageName": "Gemstone",
+    "url": "https://www.tanishq.co.in/shop/gemstone?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-123",
+    "pageName": "Gemstone Earrings",
+    "url": "https://www.tanishq.co.in/shop/gemstone-earrings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-124",
+    "pageName": "Gemstone Pendants",
+    "url": "https://www.tanishq.co.in/shop/gemstone-pendants?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-125",
+    "pageName": "Gemstone Rings",
+    "url": "https://www.tanishq.co.in/shop/gemstone-rings?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-126",
+    "pageName": "Emerald Stone",
+    "url": "https://www.tanishq.co.in/shop/emerald-stone?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-127",
+    "pageName": "Ruby",
+    "url": "https://www.tanishq.co.in/shop/ruby?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-005",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/gemstone?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-128",
+    "pageName": "All Rivaah",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-129",
+    "pageName": "Wedding Choker",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Necklace%20Set",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-130",
+    "pageName": "Wedding Haram",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Haram",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-131",
+    "pageName": "Wedding Bangles",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Bangle",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-132",
+    "pageName": "Wedding Diamond",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Diamond%20Jewellery",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-133",
+    "pageName": "Wedding Mangalsutra",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Mangalsutra",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-134",
+    "pageName": "Accessories",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=product&amp;prefv1=Others",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-006",
+    "pageName": "Bengali Bride",
+    "url": "https://www.tanishq.co.in/rivaah/bengali?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-007",
+    "pageName": "Bihari Bride",
+    "url": "https://www.tanishq.co.in/rivaah/bihari?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-008",
+    "pageName": "Gujarati Bride",
+    "url": "https://www.tanishq.co.in/rivaah/gujarati?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-009",
+    "pageName": "Kannada Bride",
+    "url": "https://www.tanishq.co.in/rivaah/kannada?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-010",
+    "pageName": "Marathi Bride",
+    "url": "https://www.tanishq.co.in/rivaah/marathi?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-011",
+    "pageName": "Marwari Bride",
+    "url": "https://www.tanishq.co.in/rivaah/marwari?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-012",
+    "pageName": "Metro Bride",
+    "url": "https://www.tanishq.co.in/rivaah/metro?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-013",
+    "pageName": "Tamil Bride",
+    "url": "https://www.tanishq.co.in/rivaah/tamil?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-014",
+    "pageName": "Telugu Bride",
+    "url": "https://www.tanishq.co.in/rivaah/telugu?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-135",
+    "pageName": "Plain Gold",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Gold%20Jewellery",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-136",
+    "pageName": "Plain Jewellery With Stones",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Plain%20Jewellery%20with%20Stones",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-137",
+    "pageName": "Glass Kundan",
+    "url": "https://www.tanishq.co.in/shop/glass-kundan?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-138",
+    "pageName": "Jewellery With Gemstones",
+    "url": "https://www.tanishq.co.in/shop/rivaah?lang=en_IN&amp;prefn1=jewelleryType&amp;prefv1=Jewellery%20with%20Gemstones",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-139",
+    "pageName": "Polki",
+    "url": "https://www.tanishq.co.in/shop/romance-of-polki?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-140",
+    "pageName": "Rivaah Kannada",
+    "url": "https://www.tanishq.co.in/shop/rivaah-kannada?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-141",
+    "pageName": "Her",
+    "url": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-015",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/gifting?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PDP-001",
+    "pageName": "Tanishq Gift Card",
+    "url": "https://www.tanishq.co.in/product/tanishq-gift-card-GCTanishq.html?lang=en_IN",
+    "pageType": "Product Detail Page (PDP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PDP-002",
+    "pageName": "Tanishq E-Gift Card",
+    "url": "https://www.tanishq.co.in/product/tanishq-e-gift-card-eGCTanishq.html?lang=en_IN",
+    "pageType": "Product Detail Page (PDP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-142",
+    "pageName": "&lt;25K",
+    "url": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=0&amp;pmax=25000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-143",
+    "pageName": "25K - 50K",
+    "url": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=25000&amp;pmax=50000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-144",
+    "pageName": "50K - 1L",
+    "url": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=50000&amp;pmax=100000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-145",
+    "pageName": "1L &amp; Above",
+    "url": "https://www.tanishq.co.in/shop/gifting-jewellery?lang=en_IN&amp;pmin=100000&amp;pmax=3000000",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-146",
+    "pageName": "Wedding",
+    "url": "https://www.tanishq.co.in/shop/traditional-touch?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-147",
+    "pageName": "Birthday",
+    "url": "https://www.tanishq.co.in/shop/birthday?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-148",
+    "pageName": "Anniversary",
+    "url": "https://www.tanishq.co.in/shop/birthday?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-149",
+    "pageName": "Auspicious",
+    "url": "https://www.tanishq.co.in/shop/auspicious?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-016",
+    "pageName": "Titan Corporate Gifting",
+    "url": "https://www.titancorporategifting.com/enquiry/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-017",
+    "pageName": "Under 50K",
+    "url": "https://www.tanishq.co.in/under-50k?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-018",
+    "pageName": "Gold Exchange",
+    "url": "https://www.tanishq.co.in/exchange?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-150",
+    "pageName": "Elan",
+    "url": "https://www.tanishq.co.in/shop/elan?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-151",
+    "pageName": "KonkonKotha",
+    "url": "https://www.tanishq.co.in/shop/konkonkotha?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-152",
+    "pageName": "Kundan Stories",
+    "url": "https://www.tanishq.co.in/shop/kundan-stories?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-019",
+    "pageName": "Maithili",
+    "url": "https://www.tanishq.co.in/rivaah/maithili?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-153",
+    "pageName": "Unbound",
+    "url": "https://www.tanishq.co.in/shop/unbound?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-020",
+    "pageName": "Joy Of Dressing",
+    "url": "https://www.tanishq.co.in/thejoyofdressing?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-154",
+    "pageName": "Nav-raani",
+    "url": "https://www.tanishq.co.in/shop/nav-raani?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-155",
+    "pageName": "GlamDays",
+    "url": "https://www.tanishq.co.in/shop/glamdays?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-021",
+    "pageName": "Digital Gold",
+    "url": "https://www.tanishq.co.in/digigold/home",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-022",
+    "pageName": "Golden Harvest",
+    "url": "https://www.tanishqgoldenharvest.co.in/online/home",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-023",
+    "pageName": "Gold Rate",
+    "url": "https://www.tanishq.co.in/gold-rate.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-024",
+    "pageName": "Mia",
+    "url": "https://www.tanishq.co.in/mia?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-025",
+    "pageName": "Tata NeuPass",
+    "url": "https://www.tanishq.co.in/tata-neu.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-026",
+    "pageName": "Blogs",
+    "url": "https://blog.tanishq.co.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-027",
+    "pageName": "Book An Appointment",
+    "url": "https://www.tanishq.co.in/book-an-appointment?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-028",
+    "pageName": "Jewellery Care Guide",
+    "url": "https://www.tanishq.co.in/find-jewellery-care-guide.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-029",
+    "pageName": "Ring Size Guide",
+    "url": "https://www.tanishq.co.in/find-your-ring-size.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-030",
+    "pageName": "Zoya",
+    "url": "https://www.zoya.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-031",
+    "pageName": "Mia",
+    "url": "https://www.miabytanishq.com/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-032",
+    "pageName": "Titan",
+    "url": "https://www.titan.co.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-033",
+    "pageName": "Fastrack",
+    "url": "https://www.fastrack.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-034",
+    "pageName": "Sonata",
+    "url": "https://www.sonatawatches.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-035",
+    "pageName": "Taneira",
+    "url": "https://www.taneira.com/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-036",
+    "pageName": "Titan Eye+",
+    "url": "https://www.titaneyeplus.com/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-037",
+    "pageName": "Skinn",
+    "url": "https://www.skinn.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-038",
+    "pageName": "Irth",
+    "url": "https://www.irth.in/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-156",
+    "pageName": "Gold",
+    "url": "https://www.tanishq.co.in/shop/gold?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-157",
+    "pageName": "Gold Coin",
+    "url": "https://www.tanishq.co.in/shop/gold-coin?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-158",
+    "pageName": "Diamond",
+    "url": "https://www.tanishq.co.in/shop/diamond?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-039",
+    "pageName": "Gemstone",
+    "url": "https://www.tanishq.co.in/gemstone?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-040",
+    "pageName": "Wedding",
+    "url": "https://www.tanishq.co.in/rivaah?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-159",
+    "pageName": "Community",
+    "url": "https://www.tanishq.co.in/shop/community?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-160",
+    "pageName": "Gift Card",
+    "url": "https://www.tanishq.co.in/shop/gift-card?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-161",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/shop/the-joy-of-dressing?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-041",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/adhyantara?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-042",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/exchange?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-043",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.tanishq.co.in/festive-picks?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-044",
+    "pageName": "Terms &amp; Conditions applied",
+    "url": "https://www.tanishq.co.in/offers-terms-and-conditions.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-162",
+    "pageName": "Auspicious Occasion",
+    "url": "https://www.tanishq.co.in/shop/auspicious?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-163",
+    "pageName": "Origami Edit",
+    "url": "https://www.tanishq.co.in/shop/origami-edit?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-045",
+    "pageName": "Diamond",
+    "url": "https://www.tanishq.co.in/diamonds?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-046",
+    "pageName": "Dailywear",
+    "url": "https://www.tanishq.co.in/dailywear?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PLP-164",
+    "pageName": "Silver Idols",
+    "url": "https://www.tanishq.co.in/shop/silver-idols?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-165",
+    "pageName": "Station Mangalsutra",
+    "url": "https://www.tanishq.co.in/shop/station-mangalsutra?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "PLP-166",
+    "pageName": "Women Jewellery",
+    "url": "https://www.tanishq.co.in/shop/womens-jewellery?lang=en_IN",
+    "pageType": "Product Listing Page (PLP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-047",
+    "pageName": "Jewellery Guide",
+    "url": "https://www.tanishq.co.in/jewellery-care-guide.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-048",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://play.google.com/store/apps/details?id=com.titancompany.tanishqapp&amp;pli=1#cm_sp=Homepage-_-footer-_-AndroidAppLogo",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "PDP-003",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://apps.apple.com/in/app/tanishq-a-tata-product/id1494086207#cm_sp=Homepage-_-footer-_-IOSApp",
+    "pageType": "Product Detail Page (PDP)",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "High"
+  },
+  {
+    "id": "NAV-049",
+    "pageName": "Delivery Information",
+    "url": "https://www.tanishq.co.in/delivery-information.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-050",
+    "pageName": "International Shipping",
+    "url": "https://www.tanishq.co.in/international-shipping.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-051",
+    "pageName": "Payment Options",
+    "url": "https://www.tanishq.co.in/payment-options.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-052",
+    "pageName": "Track your Order",
+    "url": "https://www.tanishq.co.in/order/track?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-053",
+    "pageName": "Returns",
+    "url": "https://www.tanishq.co.in/returns.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "LOCATOR-002",
+    "pageName": "Find a Store",
+    "url": "https://stores.tanishq.co.in",
+    "pageType": "Store Locator",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "CMS-002",
+    "pageName": "Exercise Your Rights",
+    "url": "https://privacyportal-in.onetrust.com/webform/53ec83ca-0693-46f3-a55b-110c3f8f5a64/b60de04c-c244-4b66-8c64-38efbe992709",
+    "pageType": "Informational / CMS Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "CMS-003",
+    "pageName": "Help &amp; FAQs",
+    "url": "https://www.tanishq.co.in/help-faqs.html?lang=en_IN",
+    "pageType": "Informational / CMS Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-054",
+    "pageName": "About Tanishq",
+    "url": "https://www.tanishq.co.in/about-tanishq?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-055",
+    "pageName": "Cookie Policy",
+    "url": "https://www.tanishq.co.in/cookie-policy.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-056",
+    "pageName": "1800-296-6677",
+    "url": "tel:18002966677",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-057",
+    "pageName": "-->",
+    "url": "mailto:customercare@tataneu.com",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-058",
+    "pageName": "+91 8147349242",
+    "url": "https://api.whatsapp.com/send?phone=8147349242&amp;amp;text=Hi, Can I connect with Tanishq customer care!&amp;amp;tex",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-059",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "mailto:ecomsupport@titan.co.in",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-060",
+    "pageName": "Cyber Security Policy",
+    "url": "https://www.tanishq.co.in/cyber-security-policy.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "CMS-004",
+    "pageName": "Terms &amp; Conditions",
+    "url": "https://www.tanishq.co.in/terms-and-conditions.html?lang=en_IN",
+    "pageType": "Informational / CMS Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "CMS-005",
+    "pageName": "Privacy Notice",
+    "url": "https://www.tanishq.co.in/privacy-notice.html?lang=en_IN",
+    "pageType": "Informational / CMS Page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-061",
+    "pageName": "Disclaimer",
+    "url": "https://www.tanishq.co.in/disclaimer.html?lang=en_IN",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-062",
+    "pageName": "Cookie Policy.",
+    "url": "https://www.tanishq.co.in/cookie-policy.html",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-063",
+    "pageName": "More information",
+    "url": "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  },
+  {
+    "id": "NAV-064",
+    "pageName": "Unnamed Nav Link / Banner",
+    "url": "https://www.onetrust.com/solutions/consent-and-preferences/",
+    "pageType": "General Navigation / Sub-page",
+    "discoverySource": "Homepage (DOM Extraction)",
+    "researchStatus": "Discovered",
+    "priority": "Medium"
+  }
+]

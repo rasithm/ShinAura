@@ -21,3 +21,4 @@
 - Initialized project git repository.
 - Configured Vite + React + Tailwind CSS as the target architecture.
 - Adopted luxury jewellery design tokens and principles derived from the workspace design specifications (`Landing-page`, `gold`, `diamond`, `diamond-product`).
+

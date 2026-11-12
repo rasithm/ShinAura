@@ -33,3 +33,4 @@
 - **NFR-PERF-01:** Blazing fast client-side navigation using React Router and Vite's optimized build.
 - **NFR-UI-01:** Strict adherence to extracted design tokens (`DESIGN.md` and `SKILL.md`) for color hierarchy, spacing, and typography.
 - **NFR-RESP-01:** 100% mobile, tablet, and desktop responsive layout.
+
