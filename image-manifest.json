@@ -1,0 +1,158 @@
+[
+  {
+    "file": "src/client/public/images/demo/hero/hero-01-bridal-gold.webp",
+    "dimensions": "1920x1080",
+    "ratio": "16:9",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/hero/hero-02-diamond.webp",
+    "dimensions": "1920x1080",
+    "ratio": "16:9",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/hero/hero-03-gold-collection.webp",
+    "dimensions": "1920x1080",
+    "ratio": "16:9",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/categories/category-gold.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/categories/category-diamond.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/categories/category-silver.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/categories/category-platinum.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/categories/category-bridal.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/carousel/carousel-01-ring.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/carousel/carousel-02-necklace.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/carousel/carousel-03-earrings.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/carousel/carousel-04-bangle.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/carousel/carousel-05-bridal.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/carousel/carousel-06-pendant.webp",
+    "dimensions": "800x1000",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/collections/collection-silver-band.webp",
+    "dimensions": "1600x900",
+    "ratio": "16:9",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/collections/collection-custom-band.webp",
+    "dimensions": "1600x900",
+    "ratio": "16:9",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/brand/shinaura-monogram.webp",
+    "dimensions": "139x118",
+    "ratio": "approx. 1:1",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/brand/shinaura-wordmark.webp",
+    "dimensions": "1200x500",
+    "ratio": "12:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/gold/gold-demo-01.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/gold/gold-demo-02.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/diamond/diamond-demo-01.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/diamond/diamond-demo-02.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/silver/silver-demo-01.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/silver/silver-demo-02.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/platinum/platinum-demo-01.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  },
+  {
+    "file": "src/client/public/images/demo/products/platinum/platinum-demo-02.webp",
+    "dimensions": "1200x1500",
+    "ratio": "4:5",
+    "status": "temporary demo asset"
+  }
+]

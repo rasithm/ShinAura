@@ -1,53 +1,83 @@
 {
   "version": 1,
   "skills": {
+    "animate": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agent/skills/animate/SKILL.md",
+      "computedHash": "6e7a0d28864bd9cb658913049df6944ce320a3646ac0e339ba8c7d99a9e764e5"
+    },
     "apple-design": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
-      "skillPath": "skills/apple-design/SKILL.md",
-      "computedHash": "f3f1d2cbc8f3e79ccddff05f4e42d34d995f057fb30ff670e4edf8c87d568b69"
+      "skillPath": ".agent/skills/apple-design/SKILL.md",
+      "computedHash": "bcab965ec01d05101b817714f8ccaf68632d1697b822f65718e811119a77c049"
     },
     "break-ui": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
-      "skillPath": "skills/break-ui/SKILL.md",
-      "computedHash": "79e9e01e3f2fe2ced55448b55de1835c6e641826ee0a81991289e79d3f50cdc7"
+      "skillPath": ".agent/skills/break-ui/SKILL.md",
+      "computedHash": "c162e1a2f0ce720cc774b336089c7c4af01bb141bdca8dd7491b8727193ad11c"
     },
     "design-taste-frontend": {
       "source": "Leonxlnx/taste-skill",
       "sourceType": "github",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "computedHash": "974e1bb8cf7c78d3a63f1456d54a97119c03e7ab8bf374e04ade800892326ec7"
+      "skillPath": ".agent/skills/design-taste-frontend/SKILL.md",
+      "computedHash": "01f2fa12d582a94381d9da0c38d5e21debc64c9680e3c3a84f0335691f5fb998"
     },
     "emil-design-eng": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
-      "skillPath": "skills/emil-design-eng/SKILL.md",
-      "computedHash": "74e0ede3a72c476a4c293e1e34d75fa1713f83bdc5c6c1cd76f1002fc564ecc6"
+      "skillPath": ".agent/skills/emil-design-eng/SKILL.md",
+      "computedHash": "f66556037b4c416dd23a5176303f00337b945343cfa70fee1f4c774fa856c7a9"
+    },
+    "impeccable": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agent/skills/impeccable/SKILL.md",
+      "computedHash": "4bfcdf3d85bc1508ff123284bea5057e9068f794199fbd81882332934bbf57ae"
     },
     "mobile-native": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
-      "skillPath": "skills/mobile-native/SKILL.md",
-      "computedHash": "8d77850a34ec20f745aed3215aa0d587e90438599bb09dc72d9d09ce896a5765"
+      "skillPath": ".agent/skills/mobile-native/SKILL.md",
+      "computedHash": "0952ba031c849ba11dcefa4755f178457b9bca6a794e9bb6fc725aa1c1cc0dea"
+    },
+    "pick-ui-library": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agent/skills/pick-ui-library/SKILL.md",
+      "computedHash": "6a3532136cf7f2a82dcfd8f7edd84787739749d8a9c1a8081534ee549d284de4"
     },
     "prototype": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
-      "skillPath": "skills/prototype/SKILL.md",
-      "computedHash": "165c803775adbe0df600b961167747b6ba6577e6e1dc9ae1b87fcf5dee800645"
+      "skillPath": ".agent/skills/prototype/SKILL.md",
+      "computedHash": "c7e70974979da914e45040a3ce31865fb94e7faef09c2cf188d19881a46eda42"
+    },
+    "redesign-existing-projects": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agent/skills/redesign-existing-projects/SKILL.md",
+      "computedHash": "d5a62efaf36fa52ea1966e06ce74452b3466a4f179af34fbce65f2c8e5461349"
+    },
+    "review-animations": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agent/skills/review-animations/SKILL.md",
+      "computedHash": "5b2a8f5986d19514abef830d178ead49f21d254fee137b45aa0ca7cad4f80efd"
     },
     "security-audit": {
       "source": "cloudflare/security-audit-skill",
       "sourceType": "github",
-      "skillPath": "skills/security-audit/SKILL.md",
-      "computedHash": "e6b2e317de75da97e9de18d842982994803f3a67a4a6d8154a82323dc3de8528"
+      "skillPath": ".agent/skills/security-audit/SKILL.md",
+      "computedHash": "2a68ab5531dfccedac2b054e0814f2b6517daae9887b3ee40afcc5d8a7063c3a"
     },
     "ui-ux-pro-max": {
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
-      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
-      "computedHash": "97892bbdba4c4aebac5b61b9519c0fa71eb8e5049946ead8202ce2e214d15c51"
+      "skillPath": ".agent/skills/ui-ux-pro-max/SKILL.md",
+      "computedHash": "43d1c5add9a2bcad87bce49cef5159f77fd6252bf78f1f2d98e50600d7861f7d"
     }
   }
 }
