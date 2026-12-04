@@ -18,9 +18,13 @@ Read when: migrating the old project into this structure.
 
 ## Remove from the project (security)
 - `X.zip` and `Exam-edit.zip` are other projects. Do not copy from them. They contain `.env`, `key.txt` and `.git` history. Rotate any keys inside them.
-- `coderabbit/api.txt` contains a key. Rotate it and delete the file from the project.
+- The obsolete CodeRabbit credential file was removed. Confirm historical credential revocation with the provider.
 - Any `.env` in the project is git-ignored and never committed.
 
-## Keep the skill folder
-- `.agent/skills/impeccable/` (installed). See docs/11-skills.md.
-- `skills-lock.json` lists 8 skills that are not in the folder. See docs/11-skills.md for what to install and what to drop.
+## Preserved project assets
+- All 13 project skills have a SKILL.md under `.agent/skills/`. The client retains all 26 demo WebP images.
+
+## Security verification — 2026-12-04
+- The root environment file is ignored and untracked. The five server-only SMTP settings passed validation. The obsolete mail aliases, standalone REST key and CodeRabbit setting were removed. Syntax, quoting, duplicate-name and public-variable checks passed.
+- A synthetic HTTP error and a controlled database connection failure retained their internal diagnostic codes without disclosing sensitive test data in logs. The HTTP response remained generic.
+- The obsolete credential file was removed from the index. Its prior version remains in Git history. Provider-side revocation requires manual confirmation.

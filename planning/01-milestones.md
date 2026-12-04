@@ -19,3 +19,10 @@ Read when: starting or planning any build step. Each milestone ends with tests a
 | M12 | Handover: README for owner, deployment checklist (not deployed without approval) | Human approval recorded |
 
 Rules: one milestone at a time. Do not start M(n+1) until M(n) tests pass and the human approves.
+
+## Pre-development checkpoint — 2026-12-04
+
+- Client and server typechecks and builds passed. After the server configuration changes, the backend passed both checks again. The health endpoint returned HTTP 200 with the expected JSON and a connected database. Allowed and unrelated browser origins were checked.
+- MongoDB Atlas passed ping and isolated document creation, read, update, deletion and absence verification. Cloudinary passed authentication, upload, retrieval, WebP transformation, deletion and test-namespace cleanup. Both services passed authenticated connectivity checks after credential rotation.
+- Brevo authenticated over STARTTLS and accepted a message through the canonical server SMTP configuration. The owner confirmed inbox receipt for the earlier test. Receipt of the post-migration message is pending.
+- Pre-development verification is complete. See planning/02-cleanup.md for manual follow-up. M1 awaits owner approval.

@@ -28,7 +28,9 @@ Read when: any auth, cookie, upload, admin or config change.
 ## Secrets and config
 - .env (git-ignored) holds: MONGODB_URI, JWT_SECRET, CLOUDINARY_*, SMTP_*, OWNER_WHATSAPP_NUMBER, CLIENT_ORIGIN.
 - .env.example lists names with empty values.
-- Rotate any key found in old archives (X.zip, Exam-edit.zip, coderabbit/api.txt) before use.
+- Backend mail uses SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS and SMTP_FROM. Port 587 requires STARTTLS and port 465 uses implicit TLS.
+- Log internal operation codes and timestamps. Exclude request data and raw exception details.
+- Revoke historical credentials with their provider, including any found in old archives (X.zip, Exam-edit.zip).
 
 ## Privacy
 - Store only what the flows need. Customer data visible to admin only.

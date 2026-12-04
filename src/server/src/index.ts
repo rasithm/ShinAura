@@ -21,13 +21,15 @@ app.use((_req, res) => {
 });
 
 // Generic error handler: never leaks stack traces or internal messages
-app.use((err: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
-  console.error('[error]', err);
+app.use((_err: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
+  console.error({ code: 'HTTP_INTERNAL', operation: 'handleRequest', status: 500, time: new Date().toISOString() });
   res.status(500).json({ error: { code: 'INTERNAL', message: 'Something went wrong' } });
 });
 
 async function start() {
-  await connectDb().catch((e) => console.error('[db] connection failed', e.message));
+  await connectDb().catch(() => {
+    console.error({ code: 'DB_CONNECT_FAILED', operation: 'connectDb', time: new Date().toISOString() });
+  });
   app.listen(env.PORT, () => console.log(`[api] listening on http://localhost:${env.PORT}`));
 }
 
