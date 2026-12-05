@@ -3,8 +3,8 @@
 - T01: passed — build, typecheck, lint, tests and responsive browser gate. Commit: e55b67a
 - T02: passed — build, typecheck, lint, tests and responsive browser gate. Commit: 6b453a9
 - T03: passed — build, typecheck, lint, tests and responsive browser gate. Commit: 7f9f0ff
-- T04: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T04:
-- T05: pending
+- T04: passed — build, typecheck, lint, tests and responsive browser gate. Commit: 431cd45
+- T05: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T05:
 - T06: pending
 - T07: pending
 - T08: pending

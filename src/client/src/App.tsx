@@ -1,4 +1,5 @@
-import { Route, Routes, Link } from 'react-router-dom';
+import { Route, Routes, Link, useLocation } from 'react-router-dom';
+import PromoStrip from './components/PromoStrip';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
 import Landing from './pages/Landing';
@@ -15,8 +16,10 @@ function ComingSoon({ title }: { title: string }) {
 }
 
 export default function App() {
+  const location = useLocation();
   return (
     <div className="flex min-h-screen flex-col">
+      {location.pathname === '/' && <PromoStrip />}
       <Header />
       <div className="flex-1">
         <Routes>

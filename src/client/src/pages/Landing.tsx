@@ -1,67 +1,121 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useConfig } from '../config';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+} from 'lucide-react';
+import { collections, collectionPath } from '../lib/collections';
+import { demoImage } from '../lib/images';
+import '../styles/landing.css';
 
-const categories = [
-  { label: 'Gold Jewellery', to: '/shop/gold', note: 'Necklaces · Bangles · Earrings · Rings' },
-  { label: 'Diamond Jewellery', to: '/shop/diamond', note: 'Rings · Earrings · Necklaces' },
-  { label: 'Polki Jewellery', to: '/shop/polki', note: 'Traditional · Bridal · Statement' },
-  { label: 'Gemstone Jewellery', to: '/shop/gemstone', note: 'Ruby · Emerald · Sapphire' },
-  { label: 'Silver Jewellery', to: '/shop/silver', note: 'Everyday · Gifting' },
+const slides = [
+  {
+    image: 'hero/hero-01-bridal-gold',
+    label: 'Bridal gold',
+    alt: 'Red-stone bridal gold necklace resting on maroon velvet',
+  },
+  {
+    image: 'hero/hero-02-diamond',
+    label: 'Diamond detail',
+    alt: 'A close look at a diamond jewellery design',
+  },
+  {
+    image: 'hero/hero-03-gold-collection',
+    label: 'The gold collection',
+    alt: 'A selection of gold jewellery from the demo collection',
+  },
 ];
-
-const steps = ['Share your idea', 'Design & quote', 'Confirmation & advance', 'Crafting process', 'Delivery'];
-
+function Hero() {
+  const [index, setIndex] = useState(0),
+    slide = slides[index];
+  function move(delta: number) {
+    setIndex((i) => (i + delta + slides.length) % slides.length);
+  }
+  return (
+    <section className="studio-hero" aria-label="ShinAura studio">
+      <div className="hero-copy">
+        <p className="eyebrow flex items-center gap-3">
+          <span className="h-px w-8 bg-gold" />
+          Bespoke jewellery studio
+        </p>
+        <h1>
+          Your Dream <br />
+          Jewellery, <em>Our Creation.</em>
+        </h1>
+        <p className="hero-intro">
+          From a first sketch to a piece you’ll keep. Work with our studio to
+          turn your idea into jewellery made for you.
+        </p>
+        <div className="hero-actions">
+          <Link className="btn-primary gap-3" to="/custom">
+            Start a custom design <ArrowRight size={15} />
+          </Link>
+          <Link className="text-link" to="/shop/all">
+            Browse designs
+          </Link>
+        </div>
+      </div>
+      <figure className="hero-photo">
+        <img
+          key={slide.image}
+          src={demoImage(slide.image)}
+          alt={slide.alt}
+        />
+        <figcaption>
+          <span aria-live="polite">{slide.label}</span>
+          <div>
+            <button aria-label="Previous hero image" onClick={() => move(-1)}>
+              <ChevronLeft />
+            </button>
+            <span>
+              {index + 1} / {slides.length}
+            </span>
+            <button aria-label="Next hero image" onClick={() => move(1)}>
+              <ChevronRight />
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+  );
+}
 export default function Landing() {
-  const { ownerWhatsAppNumber } = useConfig();
   return (
     <main>
-      <section className="bg-silk bg-cover bg-center">
-        <div className="bg-white/40">
-          <div className="mx-auto max-w-[1280px] px-6 py-24">
-            <p className="text-xs uppercase tracking-[0.3em] text-gold">Customised · Elegant · Timeless</p>
-            <h1 className="mt-4 max-w-2xl text-5xl leading-[1.05] md:text-6xl">Your Dream Jewellery, Our Creation</h1>
-            <p className="mt-5 max-w-xl text-muted">Share your idea and we craft a piece made just for you. Home-based studio, authentic materials, no ready stock.</p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link to="/custom" className="btn-primary">Start a custom design</Link>
-              <Link to="/shop/all" className="btn-secondary">Browse designs</Link>
-            </div>
-            {ownerWhatsAppNumber && <a className="mt-6 inline-block text-sm text-maroon underline underline-offset-4" href={'https://wa.me/' + ownerWhatsAppNumber}>
-              Chat on WhatsApp
-            </a>}
-          </div>
+      <Hero />
+      <section
+        className="frame collection-section"
+        aria-labelledby="collections-heading"
+      >
+        <div className="section-heading">
+          <h2 id="collections-heading">Shop by category</h2>
+          <span className="heading-rule" />
+          <Link className="text-link" to="/shop/all">
+            View all <ArrowUpRight size={16} />
+          </Link>
         </div>
-      </section>
-
-      <section className="mx-auto max-w-[1280px] px-4 py-16 md:px-8">
-        <h2 className="section-title text-center">Shop by Category</h2>
-        <ul className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
-          {categories.map((c) => (
-            <li key={c.label}>
-              <Link to={c.to} className="card block h-full overflow-hidden">
-                <div className="flex aspect-[4/5] items-center justify-center bg-tint text-sm text-muted" aria-hidden="true">Image placeholder</div>
-                <div className="p-4">
-                  <h3 className="text-xl">{c.label}</h3>
-                  <p className="mt-1 text-xs text-muted">{c.note}</p>
+        <ul className="collection-grid">
+          {collections.map((c) => (
+            <li key={c.name}>
+              <Link to={collectionPath(c.name)}>
+                <div className="collection-photo">
+                  <img
+                    className="image-hover"
+                    src={demoImage(c.image)}
+                    alt={c.alt}
+                    loading="lazy"
+                  />
+                </div>
+                <div className="collection-caption">
+                  <h3>{c.name}</h3>
+                  <ArrowUpRight size={16} />
                 </div>
               </Link>
             </li>
           ))}
         </ul>
-      </section>
-
-      <section className="bg-cream">
-        <div className="mx-auto max-w-[1280px] px-6 py-16">
-          <h2 className="section-title text-center">How We Work</h2>
-          <ol className="mt-10 grid gap-6 md:grid-cols-5">
-            {steps.map((s, i) => (
-              <li key={s} className="text-center">
-                <span className="font-heading text-4xl text-gold">{i + 1}</span>
-                <p className="mt-2 text-sm font-semibold text-ink">{s}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-10 text-center text-xs text-muted">Costs are shared on enquiry, based on your design, size and materials.</p>
-        </div>
       </section>
     </main>
   );
