@@ -8,8 +8,8 @@
 - T06: passed — client typecheck, build, lint, 2 unit tests and 9 browser tests. Screenshots at 390, 768 and 1440 px in planning/screenshots/T06/. Commit: 284b912
 - T07: passed — build, lint, typecheck and four serial tests. Commit: 0610c21.
 - T08: passed — build, lint, typecheck and five serial tests. Commit: ea5bf11.
-- T09: passed — build, typecheck, lint, 2 unit and 11 browser tests. Commit: previous task HEAD.
-- T10: pending
+- T09: passed — build, typecheck, lint, 2 unit and 11 browser tests. Commit: bf335b0.
+- T10: passed — typecheck, build, lint and two live gallery browser tests. Commit: previous task HEAD.
 - T11: pending
 - T12: pending
 - T13: pending

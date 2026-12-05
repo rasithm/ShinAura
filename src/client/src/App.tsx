@@ -2,6 +2,7 @@ import { Route, Routes, Link, useLocation } from 'react-router-dom';
 import PromoStrip from './components/PromoStrip';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
+import Product from './pages/Product';
 import Listing from './pages/Listing';
 import Landing from './pages/Landing';
 
@@ -25,6 +26,7 @@ export default function App() {
       <div className="flex-1">
         <Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/product/:code" element={<Product />} />
           <Route path="/shop/:category" element={<Listing />} />
           <Route path="*" element={<ComingSoon title="Page not found" />} />
         </Routes>
