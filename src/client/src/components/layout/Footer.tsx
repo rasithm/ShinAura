@@ -1,34 +1,24 @@
-import { config } from '../../config';
+import { Link } from 'react-router-dom';
+import { Globe, Instagram, Mail, Phone } from 'lucide-react';
+import { useConfig } from '../../config';
+import { demoImage } from '../../lib/images';
 
-// Footer mirrors the business card: silk background, monogram, tagline, category line, contact rows.
-export default function Footer() {
-  return (
-    <footer className="bg-silk bg-cover bg-center text-ink">
-      <div className="bg-cream/80">
-        <div className="mx-auto grid max-w-[1280px] gap-10 px-6 py-14 md:grid-cols-3">
-          <div>
-            <p className="font-heading text-4xl font-bold text-maroon">ShinAura</p>
-            <p className="text-xs tracking-[0.3em] text-gold">GEMS AND JEWELLERY</p>
-            <p className="mt-4 font-script text-2xl text-gold">Where elegance meets you</p>
-          </div>
-          <ul className="space-y-3 text-sm">
-            <li>WhatsApp: {config.publicPhoneDisplay}</li>
-            <li>{config.email}</li>
-            <li>{config.website}</li>
-            <li>Instagram: @{config.instagramHandle}</li>
-          </ul>
-          <ul className="space-y-2 text-sm">
-            <li><a className="hover:text-gold" href="/care-guide">Care guide</a></li>
-            <li><a className="hover:text-gold" href="/ring-size">Ring size guide</a></li>
-            <li><a className="hover:text-gold" href="/delivery">Delivery and returns</a></li>
-            <li><a className="hover:text-gold" href="/terms">Terms</a></li>
-            <li><a className="hover:text-gold" href="/privacy">Privacy</a></li>
-          </ul>
-        </div>
-        <p className="border-t border-border py-4 text-center text-[11px] tracking-[0.2em] text-muted">
-          CUSTOM JEWELLERY • DIAMONDS • GOLD • SILVER
-        </p>
-      </div>
-    </footer>
-  );
+const pages = [['Care guide','/care-guide'],['Ring size guide','/ring-size'],['Delivery and returns','/delivery'],['Terms','/terms'],['Privacy','/privacy'],['Contact','/contact']];
+export default function Footer(){
+  const contact=useConfig(), handle=contact.instagramHandle.replace(/^@/,'');
+  const contacts=[
+    {Icon:Phone,label:contact.publicPhoneDisplay,href:contact.ownerWhatsAppNumber?'https://wa.me/'+contact.ownerWhatsAppNumber:'tel:'+contact.publicPhoneDisplay.replace(/[^+\d]/g,'')},
+    {Icon:Mail,label:contact.email,href:'mailto:'+contact.email},
+    {Icon:Globe,label:contact.website,href:'https://'+contact.website},
+    {Icon:Instagram,label:handle?'@'+handle:'',href:'https://www.instagram.com/'+encodeURIComponent(handle)+'/'},
+  ];
+  return <footer className="border-t border-gold bg-cream bg-silk bg-cover bg-center text-ink">
+    <div className="frame grid gap-10 py-12 text-center md:grid-cols-[1.25fr_1fr_1fr] md:text-left">
+      <div><Link to="/" aria-label="ShinAura home"><img className="mx-auto w-40 mix-blend-multiply md:mx-0" src={demoImage('brand/shinaura-wordmark')} alt="ShinAura"/></Link>
+        <p className="mt-4 font-heading text-2xl text-maroon">Where elegance meets you</p></div>
+      <div><h2 className="mb-4 font-body text-xs font-semibold uppercase tracking-widest">The studio</h2>
+        <ul className="space-y-3">{contacts.filter(c=>c.label).map(({Icon,label,href})=><li key={href}><a className="inline-flex items-center gap-2 break-all text-sm hover:underline" href={href}><Icon size={16}/>{label}</a></li>)}</ul></div>
+      <nav aria-label="Client services"><h2 className="mb-4 font-body text-xs font-semibold uppercase tracking-widest">Client services</h2><ul className="space-y-2">{pages.map(([name,url])=><li key={url}><Link className="text-sm hover:underline" to={url}>{name}</Link></li>)}</ul></nav>
+    </div><p className="border-t border-gold/40 px-4 py-4 text-center text-xs font-medium tracking-widest">CUSTOM JEWELLERY • DIAMONDS • GOLD • SILVER</p>
+  </footer>
 }
