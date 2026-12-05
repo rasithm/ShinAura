@@ -15,13 +15,13 @@ const iconBtn =
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white">
-      <div className="mx-auto flex max-w-[1280px] items-center gap-4 px-4 py-3 md:px-8">
+      <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-4 px-4 py-3 md:px-8">
         <Link to="/" className="shrink-0" aria-label="ShinAura home">
           <span className="block font-heading text-2xl font-bold leading-none text-maroon">ShinAura</span>
           <span className="block text-[9px] tracking-[0.3em] text-gold">GEMS &amp; JEWELLERY</span>
         </Link>
 
-        <div className="mx-auto flex h-11 max-w-md flex-1 items-center rounded-pill border border-border bg-cream px-4">
+        <div className="order-last w-full md:order-none md:w-auto mx-auto flex h-11 max-w-md md:flex-1 items-center rounded-pill border border-border bg-cream px-4">
           <label htmlFor="site-search" className="sr-only">Search designs</label>
           <input id="site-search" type="search" placeholder="Search gold necklace, diamond rings…" className="w-full bg-transparent text-sm outline-none placeholder:text-muted" />
           <button type="button" className={iconBtn} aria-label="Search by photo (opens Custom page)">📷</button>

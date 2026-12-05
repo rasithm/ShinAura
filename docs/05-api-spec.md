@@ -45,7 +45,7 @@ Read when: writing routes, controllers or client fetch calls. Every route valida
 - PATCH /admin/products/:id — fields; image replace/remove.
 - PATCH /admin/products/:id/visibility — {visibility}
 - PATCH /admin/products/:id/stock — {stockStatus}
-- DELETE /admin/products/:id — removes Cloudinary assets.
+- DELETE /admin/products/:id — soft deletes the design and removes its Cloudinary assets.
 - GET /admin/custom-requests?priority&status&sort&page
 - PATCH /admin/custom-requests/:id — {status, priority}
 - GET /admin/settings, PATCH /admin/settings

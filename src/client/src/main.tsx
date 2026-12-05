@@ -1,3 +1,5 @@
+import '@fontsource-variable/cormorant-garamond/wght.css';
+import '@fontsource-variable/montserrat/wght.css';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';

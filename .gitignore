@@ -9,3 +9,6 @@ coverage/
 coderabbit/
 key.txt
 *.private-key
+
+test-results/
+playwright-report/

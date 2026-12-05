@@ -1,0 +1,29 @@
+# Task progress
+
+- T01: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T01:
+- T02: pending
+- T03: pending
+- T04: pending
+- T05: pending
+- T06: pending
+- T07: pending
+- T08: pending
+- T09: pending
+- T10: pending
+- T11: pending
+- T12: pending
+- T13: pending
+- T14: pending
+- T15: pending
+- T16: pending
+- T17: pending
+- T18: pending
+- T19: pending
+- T20: pending
+- T21: pending
+- T22: pending
+- T23: pending
+- T24: pending
+- T25: pending
+- T26: pending
+- T27: pending

@@ -3,7 +3,7 @@
 Read when: any auth, cookie, upload, admin or config change.
 
 ## Authentication
-- Password: bcrypt, cost 12. Minimum 8 characters, one upper, one lower, one digit, one symbol. Reject passwords containing the email or name.
+- Password: bcryptjs, cost 12. Minimum 8 characters, one upper, one lower, one digit, one symbol. Reject passwords containing the email or name.
 - JWT: HS256 with a 32+ byte random secret from env. Payload: sub (user id), jti (session id), role. Lifetime 7 days, sliding renewal on activity (max 30 days).
 - Cookie: name `sa_session`, HttpOnly, Secure (in production), SameSite=Lax, Path=/, no localStorage tokens.
 - Server checks each request: JWT signature, session row exists and not revoked, user loginEnabled = true, role matches route.

@@ -12,7 +12,7 @@ Read when: building any user-facing journey or the Buy logic.
 ## Journey B: product and Buy (the core rule)
 - Product page shows images (carousel only if more than one image), name, code, category, metal, stone, occasion, description, care notes, "Cost on enquiry" note, similar designs.
 - Buy button logic:
-  1. Signed out → go to login/register with `returnTo=/product/<code>`. After login, redirect to that product page. Visitor clicks Buy again.
+  1. Signed out → go to `/signin?returnTo=/product/<code>`. After login, redirect to that product page. Visitor clicks Buy again.
   2. Signed in, profile incomplete → go to profile page with `returnTo=/product/<code>` and the missing fields highlighted.
   3. Signed in, profile complete → create Enquiry record → open WhatsApp (wa.me link with pre-filled text) in a new tab → show toast.
 - Like button: signed out → login (return to same product). Signed in → toggle heart.

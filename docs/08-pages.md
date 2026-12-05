@@ -9,7 +9,7 @@ Sections in order:
 3. Shop by category: five tiles (Gold, Diamond, Polki, Gemstone, Silver) + Custom tile. Hover zoom on image.
 4. Moving card carousel: title "Latest designs". MovingCards with featured designs (count-driven). RTL auto. Link "View all".
 5. Optional video card (only if landing video exists in landing-media): a single card with muted looped video, play/pause, caption from config. Hidden if no video.
-6. How We Work: five numbered steps (Share your idea → Design & quote → Confirmation & advance → Crafting → Delivery). Note: quote is via WhatsApp; no prices shown.
+6. How We Work: five numbered steps (Share your idea → Design & quote → Design approval → Crafting → Delivery). Note: quote is via WhatsApp; no prices shown.
 7. Why customisation: four check items.
 8. Silver band (cream background): short text + "Explore silver" CTA.
 9. Custom band: "Your vision, our design" + CTA to /custom.

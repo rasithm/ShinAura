@@ -16,8 +16,8 @@ export default {
         tint: '#F4F1EE',
       },
       fontFamily: {
-        heading: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        body: ['Montserrat', 'Arial', 'sans-serif'],
+        heading: ['"Cormorant Garamond Variable"', 'Georgia', 'serif'],
+        body: ['Montserrat Variable', 'Arial', 'sans-serif'],
         script: ['"Dancing Script"', 'cursive'],
       },
       borderRadius: { card: '12px', input: '8px', pill: '999px' },

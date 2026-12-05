@@ -50,3 +50,41 @@ Read when: checking whether a requirement is already decided.
 - Storing customisation images (replaced by D9).
 - PostgreSQL / Next.js backend proposals in old research (replaced by D17).
 - Old AGENT.MD and old planning files (replaced by this set).
+
+## Master brief overrides (take precedence over earlier decisions)
+
+- D26. Showcase and enquiry site. NO price, grams, GST, making, wastage or payment text, filter or sort on any public page. Cost is "on enquiry".
+
+- D27. Customisation requests store TEXT ONLY (including desired grams). The reference image goes to WhatsApp only; never stored in MongoDB or Cloudinary.
+
+- D28. Aadhaar: optional image/PDF upload on the profile page only; Cloudinary authenticated; admin views are signed (5 minutes) and audited.
+
+- D29. Owner WhatsApp number from .env (OWNER_WHATSAPP_NUMBER), served by GET /api/v1/config. Never hard-coded. Secrets live only in .env: never print, log or commit values.
+
+- D30. Public key for designs is designCode (e.g. SA-G-001) in every route and link.
+
+- D31. Buy flow: signed out -> /signin?returnTo=/product/<code> -> back to the SAME product page -> Buy again. Signed in, profile incomplete -> /profile (missing fields highlighted). Complete -> server creates enquiry records and returns a wa.me URL -> open in a new tab + toast. Profile complete = full name, verified email, verified phone, address, pincode. returnTo must start with "/" and not "//"; otherwise it becomes "/".
+
+- D32. Likes = browsing list. Card = buying list (Buy per item, "Buy all", max 20 designs per message). Both require login.
+
+- D33. WhatsApp text is built on the server: greeting line; per design: "<name> (<code>)", product URL, up to 3 image URLs; then name, phone, email, address, pincode; then "Please share the cost and timeline for these designs. Thank you."
+
+- D34. Out of stock: card stays visible, "Out of stock" badge, softened image, button "Enquire for similar" (same category, in stock). Invisible or draft designs are 404 for the public.
+
+- D35. Order count badge appears only when the admin setting is on (default source: unique users per design who enquired).
+
+- D36. Designs use soft delete. Admin deleting removes Cloudinary assets of the design.
+
+- D37. Phone OTP provider is not chosen: adapter interface; in development the code is logged and returned; in production the phone step returns 503 with a clear message. Email OTP uses SMTP (Brevo) from .env through nodemailer.
+
+- D38. CSRF: every POST/PATCH/PUT/DELETE must carry Origin equal to CLIENT_ORIGIN and header X-Requested-With: ShinAura. Cookie sa_session: HttpOnly, Secure in production, SameSite=Lax.
+
+- D39. Passwords: bcryptjs cost 12; 8+ chars with upper, lower, digit, symbol; not containing name or email. Login limit 5 per 15 minutes per IP and per identifier; generic error text.
+
+- D40. Colours: maroon #6B1E2E and gold #B8864B are the dominant pair. White default background; beige silk (assets/brand/silk-bg.jpg) only on hero, footer and 2-3 bands. Product image tiles keep the product tint (never a white box). Green #1F4D3A for small accents only. You may add creative accents in the same family (rose gold, champagne, deep plum, warm bronze, soft ivory) for small details only; record each in DESIGN.md (name, hex, use, contrast) and mirror it in tailwind.config.js. No colour outside DESIGN.md appears in code.
+
+- D41. Fonts: Cormorant Garamond (headings), Montserrat (UI/body), Dancing Script (max two words per view). Text contrast WCAG AA. Respect prefers-reduced-motion.
+
+- D42. Images: use the existing demo set in src/client/public/images/demo/ (26 WebP + manifest) for every slot. Logo: src/client/public/images/demo/brand/shinaura-monogram.webp and shinaura-wordmark.webp (business card in assets/brand/business-card.pdf). Never wait for photos. The owner replaces images later; keep file names stable and every image behind one helper so replacement needs no code change.
+
+- D43. Seed script (idempotent, npm run seed in src/server): creates the admin account (email from ADMIN_SEED_EMAIL, password from ADMIN_SEED_PASSWORD in .env; ask only if absent), settings, landing content, and about 24 demo designs across gold, diamond, polki, gemstone, silver using the demo images as local URLs, so the whole site works with no manual data entry.
