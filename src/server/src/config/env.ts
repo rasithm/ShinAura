@@ -16,7 +16,9 @@ const schema = z.object({
     const namedMailbox = /^[^<>]+<([^<>]+)>$/.exec(value);
     return z.string().email().safeParse(namedMailbox?.[1] ?? value).success;
   }, 'Expected a sender email address or display name with address'),
-  OWNER_WHATSAPP_NUMBER: z.string().regex(/^\d{10,15}$/, 'digits with country code, no plus').default('919344533082'),
+  OWNER_WHATSAPP_NUMBER: z.string().regex(/^\d{10,15}$/, 'digits with country code, no plus'),
+  PUBLIC_PHONE_DISPLAY: z.string().optional(),
+  INSTAGRAM_HANDLE: z.string().optional(),
   OTP_DEV_LOG: z.enum(['true', 'false']).default('true'),
 });
 

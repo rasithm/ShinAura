@@ -6,7 +6,7 @@
 - T04: passed — build, typecheck, lint, tests and responsive browser gate. Commit: 431cd45
 - T05: passed — build, typecheck, lint, tests and responsive browser gate. Commit: a87a6df
 - T06: passed — client typecheck, build, lint, 2 unit tests and 9 browser tests. Screenshots at 390, 768 and 1440 px in planning/screenshots/T06/. Commit: 284b912
-- T07: pending
+- T07: passed — build, lint, typecheck and four serial tests. Commit: previous task HEAD.
 - T08: pending
 - T09: pending
 - T10: pending
