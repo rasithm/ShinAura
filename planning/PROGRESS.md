@@ -1,8 +1,8 @@
 # Task progress
 
-- T01: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T01:
-- T02: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T02:
-- T03: pending
+- T01: passed — build, typecheck, lint, tests and responsive browser gate. Commit: e55b67a
+- T02: passed — build, typecheck, lint, tests and responsive browser gate. Commit: 6b453a9
+- T03: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T03:
 - T04: pending
 - T05: pending
 - T06: pending

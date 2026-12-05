@@ -1,53 +1,290 @@
-import { Link, NavLink } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import {
+  ArrowUpRight,
+  Camera,
+  ChevronDown,
+  Diamond,
+  Heart,
+  MapPin,
+  Menu,
+  Mic,
+  Search,
+  ShoppingBag,
+  UserRound,
+} from 'lucide-react';
+import { collections, collectionPath } from '../../lib/collections';
+import { demoImage } from '../../lib/images';
+import { Modal } from '../ui';
 
-const categories = [
-  { label: 'Gold', to: '/shop/gold' },
-  { label: 'Diamond', to: '/shop/diamond' },
-  { label: 'Polki', to: '/shop/polki' },
-  { label: 'Gemstone', to: '/shop/gemstone' },
-  { label: 'Silver', to: '/shop/silver' },
-  { label: 'Custom', to: '/custom' },
-];
-
-const iconBtn =
-  'inline-flex h-10 w-10 items-center justify-center rounded-pill text-maroon hover:bg-cream focus-visible:ring-gold';
-
-export default function Header() {
+type Speech = {
+  start(): void;
+  abort(): void;
+  onresult: ((e: { results: { transcript: string }[][] }) => void) | null;
+  onend: (() => void) | null;
+};
+function SearchBox() {
+  const [query, setQuery] = useState(''),
+    [open, setOpen] = useState(false),
+    [listening, setListening] = useState(false);
+  const speech = useRef<Speech | null>(null),
+    navigate = useNavigate();
+  const browser = window as Window & {
+    SpeechRecognition?: new () => Speech;
+    webkitSpeechRecognition?: new () => Speech;
+  };
+  const Recognition =
+    browser.SpeechRecognition || browser.webkitSpeechRecognition;
+  useEffect(() => () => speech.current?.abort(), []);
+  const matches = collections.filter((c) =>
+    (c.name + ' ' + c.pieces.join(' '))
+      .toLowerCase()
+      .includes(query.toLowerCase()),
+  );
+  function listen() {
+    if (!Recognition) return;
+    if (listening) {
+      speech.current?.abort();
+      return;
+    }
+    const mic = new Recognition();
+    speech.current = mic;
+    mic.onresult = (e) => {
+      setQuery(e.results[0][0].transcript);
+      setOpen(true);
+    };
+    mic.onend = () => setListening(false);
+    mic.start();
+    setListening(true);
+  }
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white">
-      <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-4 px-4 py-3 md:px-8">
-        <Link to="/" className="shrink-0" aria-label="ShinAura home">
-          <span className="block font-heading text-2xl font-bold leading-none text-maroon">ShinAura</span>
-          <span className="block text-[9px] tracking-[0.3em] text-gold">GEMS &amp; JEWELLERY</span>
+    <form
+      className="searchbox"
+      role="search"
+      onSubmit={(e) => {
+        e.preventDefault();
+        navigate('/shop/all?q=' + encodeURIComponent(query));
+        setOpen(false);
+      }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === 'Escape') setOpen(false);
+      }}
+    >
+      <Search size={16} />
+      <input
+        aria-label="Search designs"
+        placeholder="Search designs"
+        value={query}
+        onFocus={() => setOpen(true)}
+        onChange={(e) => {
+          setQuery(e.target.value);
+          setOpen(true);
+        }}
+      />
+      <Link to="/custom" aria-label="Share a reference image">
+        <Camera size={17} />
+      </Link>
+      {Recognition && (
+        <button
+          type="button"
+          aria-label={listening ? 'Stop listening' : 'Voice search'}
+          aria-pressed={listening}
+          onClick={listen}
+        >
+          <Mic size={16} />
+        </button>
+      )}
+      {open && query.trim() && (
+        <div className="suggestions">
+          {matches.length ? (
+            matches.map((c) => (
+              <Link
+                key={c.name}
+                to={collectionPath(c.name)}
+                onClick={() => setOpen(false)}
+              >
+                {c.name}
+              </Link>
+            ))
+          ) : (
+            <button>Search all designs</button>
+          )}
+        </div>
+      )}
+    </form>
+  );
+}
+const tools = [
+  { name: 'Custom', path: '/custom', Icon: Diamond },
+  { name: 'Find us', path: '/find-us', Icon: MapPin },
+  { name: 'Likes', path: '/likes', Icon: Heart },
+  { name: 'Card', path: '/card', Icon: ShoppingBag },
+];
+export default function Header() {
+  const [panel, setPanel] = useState(''),
+    [sheet, setSheet] = useState('');
+  const header = useRef<HTMLElement>(null);
+  const location = useLocation();
+  useEffect(() => {
+    setPanel('');
+    setSheet('');
+  }, [location.key]);
+  useEffect(() => {
+    function outside(e: PointerEvent) {
+      if (!header.current?.contains(e.target as Node)) setPanel('');
+    }
+    document.addEventListener('pointerdown', outside);
+    return () => document.removeEventListener('pointerdown', outside);
+  }, []);
+  const selected = collections.find((c) => c.name === panel);
+  return (
+    <header
+      ref={header}
+      className="house-header"
+      onMouseLeave={() => setPanel('')}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setPanel('');
+      }}
+      onKeyDown={(e) => {
+        if (e.key === 'Escape') {
+          header.current
+            ?.querySelector<HTMLButtonElement>('[aria-expanded="true"]')
+            ?.focus();
+          setPanel('');
+        }
+      }}
+    >
+      <div className="frame flex items-center justify-between gap-4 py-3">
+        <button
+          className="nav-icon lg:hidden"
+          aria-label="Open menu"
+          onClick={() => setSheet('Menu')}
+        >
+          <Menu />
+        </button>
+        <Link className="house-logo" to="/" aria-label="ShinAura home">
+          <img src={demoImage('brand/shinaura-monogram')} alt="" />
+          <span>
+            ShinAura<small>Gems &amp; Jewellery</small>
+          </span>
         </Link>
-
-        <div className="order-last w-full md:order-none md:w-auto mx-auto flex h-11 max-w-md md:flex-1 items-center rounded-pill border border-border bg-cream px-4">
-          <label htmlFor="site-search" className="sr-only">Search designs</label>
-          <input id="site-search" type="search" placeholder="Search gold necklace, diamond rings…" className="w-full bg-transparent text-sm outline-none placeholder:text-muted" />
-          <button type="button" className={iconBtn} aria-label="Search by photo (opens Custom page)">📷</button>
-          <button type="button" className={iconBtn} aria-label="Voice search (hidden if unsupported)">🎤</button>
+        <div className="hidden flex-1 lg:flex lg:justify-center">
+          <SearchBox />
         </div>
-
-        <div className="flex items-center gap-1">
-          <Link to="/custom" className={iconBtn} aria-label="Custom design">◇</Link>
-          <Link to="/find-us" className={iconBtn} aria-label="Find us">⌂</Link>
-          <Link to="/likes" className={iconBtn} aria-label="Likes">♡</Link>
-          <Link to="/signin" className={iconBtn} aria-label="Profile and sign in">◯</Link>
-          <Link to="/card" className={iconBtn} aria-label="Card">▢</Link>
-        </div>
-      </div>
-
-      <nav aria-label="Categories" className="border-t border-border">
-        <ul className="mx-auto flex max-w-[1280px] justify-center gap-8 overflow-x-auto px-4 py-3 text-xs font-medium uppercase tracking-[0.12em]">
-          {categories.map((c) => (
-            <li key={c.label}>
-              <NavLink to={c.to} className={({ isActive }) => `hover:text-gold ${isActive ? 'text-gold' : 'text-maroon'}`}>
-                {c.label}
-              </NavLink>
-            </li>
+        <div className="hidden items-center gap-4 lg:flex">
+          {tools.map(({ name, path, Icon }) => (
+            <Link className="nav-tool" key={name} to={path}>
+              <Icon size={19} />
+              {name}
+              {['Likes', 'Card'].includes(name) && (
+                <small aria-label="0 items">0</small>
+              )}
+            </Link>
           ))}
-        </ul>
+          <button
+            className="nav-tool"
+            aria-expanded={panel === 'Profile'}
+            onMouseEnter={() => setPanel('Profile')}
+            onClick={() => setPanel('Profile')}
+          >
+            <UserRound size={19} />
+            Profile
+          </button>
+        </div>
+        <button
+          className="nav-icon lg:hidden"
+          aria-label="Open search"
+          onClick={() => setSheet('Search')}
+        >
+          <Search />
+        </button>
+      </div>
+      <nav
+        aria-label="Collections"
+        className="hidden justify-center gap-12 border-t border-border py-2 lg:flex"
+      >
+        {collections.map((c) => (
+          <button
+            key={c.name}
+            aria-expanded={panel === c.name}
+            onMouseEnter={() => setPanel(c.name)}
+            onFocus={() => setPanel(c.name)}
+            onClick={() => setPanel(c.name)}
+          >
+            {c.name}
+            <ChevronDown size={12} />
+          </button>
+        ))}
       </nav>
+      {selected && (
+        <div className="mega">
+          <div>
+            <p className="eyebrow">Collection</p>
+            <h2>{selected.name}</h2>
+            <Link to={collectionPath(selected.name)}>
+              Explore collection <ArrowUpRight size={14} />
+            </Link>
+          </div>
+          <div>
+            <strong>Designs</strong>
+            {selected.pieces.map((p) => (
+              <Link
+                key={p}
+                to={
+                  collectionPath(selected.name) +
+                  '?type=' +
+                  encodeURIComponent(p)
+                }
+              >
+                {p}
+              </Link>
+            ))}
+          </div>
+          <div>
+            <strong>Occasion</strong>
+            {['Everyday', 'Bridal', 'Celebration'].map((o) => (
+              <Link
+                key={o}
+                to={collectionPath(selected.name) + '?occasion=' + o}
+              >
+                {o}
+              </Link>
+            ))}
+          </div>
+          <img src={demoImage(selected.image)} alt={selected.alt} />
+        </div>
+      )}
+      {panel === 'Profile' && (
+        <div className="profile-menu">
+          <Link to="/signin">Sign in</Link>
+          <Link to="/signin?tab=register">Sign up</Link>
+        </div>
+      )}
+      {sheet && (
+        <Modal title={sheet} onClose={() => setSheet('')}>
+          {sheet === 'Search' ? (
+            <SearchBox />
+          ) : (
+            <div className="mobile-links">
+              {collections.map((c) => (
+                <details key={c.name}>
+                  <summary>{c.name}</summary>
+                  <Link to={collectionPath(c.name)}>Explore {c.name}</Link>
+                </details>
+              ))}
+              {tools.map((t) => (
+                <Link key={t.name} to={t.path}>
+                  {t.name}
+                </Link>
+              ))}
+              <Link to="/signin">Sign in</Link>
+            </div>
+          )}
+        </Modal>
+      )}
     </header>
   );
 }
