@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { buildWhatsAppUrl } from '../lib/whatsapp';
+import { useConfig } from '../config';
 
 const categories = [
   { label: 'Gold Jewellery', to: '/shop/gold', note: 'Necklaces · Bangles · Earrings · Rings' },
@@ -12,6 +12,7 @@ const categories = [
 const steps = ['Share your idea', 'Design & quote', 'Confirmation & advance', 'Crafting process', 'Delivery'];
 
 export default function Landing() {
+  const { ownerWhatsAppNumber } = useConfig();
   return (
     <main>
       <section className="bg-silk bg-cover bg-center">
@@ -24,9 +25,9 @@ export default function Landing() {
               <Link to="/custom" className="btn-primary">Start a custom design</Link>
               <Link to="/shop/all" className="btn-secondary">Browse designs</Link>
             </div>
-            <a className="mt-6 inline-block text-sm text-maroon underline underline-offset-4" href={buildWhatsAppUrl('Hello ShinAura, I would like to know more.')}>
+            {ownerWhatsAppNumber && <a className="mt-6 inline-block text-sm text-maroon underline underline-offset-4" href={'https://wa.me/' + ownerWhatsAppNumber}>
               Chat on WhatsApp
-            </a>
+            </a>}
           </div>
         </div>
       </section>

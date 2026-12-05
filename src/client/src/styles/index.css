@@ -17,3 +17,15 @@
   .card { @apply rounded-card border border-border bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-card-hover; }
   .section-title { @apply font-heading text-3xl text-maroon md:text-4xl; }
 }
+
+@layer components {
+  .field { @apply min-h-12 w-full rounded-input border border-border bg-white px-4 text-base text-ink; }
+  .chip { @apply rounded-pill border border-border bg-white px-4 py-2 text-sm; }
+  .chip[aria-pressed=true] { @apply bg-maroon text-white; }
+  .modal { @apply w-full max-w-md rounded-card bg-white p-6 text-ink shadow-sheet; }
+  .modal::backdrop { @apply bg-ink/50; }
+  .frame { @apply mx-auto w-full max-w-[1280px] px-4 md:px-8; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-maroon; }
+  .image-hover { @apply transition-transform duration-300 motion-reduce:transform-none; }
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) { a:hover .image-hover { transform:scale(1.035); } }

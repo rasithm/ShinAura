@@ -1,7 +1,7 @@
 # Task progress
 
 - T01: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T01:
-- T02: pending
+- T02: passed — build, typecheck, lint, tests and responsive browser gate. Commit: see git log --grep=^T02:
 - T03: pending
 - T04: pending
 - T05: pending
