@@ -2,6 +2,7 @@ import { Route, Routes, Link, useLocation } from 'react-router-dom';
 import PromoStrip from './components/PromoStrip';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
+import Listing from './pages/Listing';
 import Landing from './pages/Landing';
 
 // Placeholder routes: real pages arrive in milestones M3 to M9 (see planning/01-milestones.md)
@@ -24,6 +25,7 @@ export default function App() {
       <div className="flex-1">
         <Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/shop/:category" element={<Listing />} />
           <Route path="*" element={<ComingSoon title="Page not found" />} />
         </Routes>
       </div>
