@@ -1,0 +1,4 @@
+import {test,expect} from '@playwright/test';import {admit,evidence,sampleUser} from './evidence';
+for(const width of [390,1440])test('incomplete buyer returns to product after profile '+width,async({page})=>{
+ await page.setViewportSize({width,height:width===390?844:960});await admit(page);await page.route('**/api/v1/likes',r=>r.fulfill({json:{items:[]}}));await page.route('**/api/v1/card',r=>r.fulfill({json:{items:[]}}));await page.route('**/api/v1/profile',r=>r.fulfill({json:sampleUser}));await page.route('**/api/v1/profile/enquiries',r=>r.fulfill({json:{items:[]}}));await page.goto('/product/SA-G-001');const buy=page.getByRole('link',{name:'Complete profile to buy'}).first();await expect(buy).toHaveAttribute('href','/profile?returnTo=%2Fproduct%2FSA-G-001');await evidence(page,width,'T16');await buy.click();await expect(page.getByRole('heading',{name:'My profile'})).toBeVisible()
+});

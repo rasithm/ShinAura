@@ -1,3 +1,4 @@
+import Buy from '../components/Buy';
 import {useLists} from '../lib/lists';
 import {useEffect,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
@@ -19,9 +20,9 @@ function Recent({design}:{design:Design}){
 function Detail({design:d}:{design:Design}){
  const lists=useLists();
  const similar=useCatalogue<{items:Design[]}>('designs/'+encodeURIComponent(d.designCode)+'/similar');
- const [notice,setNotice]=useState('');const signedOut='/signin?returnTo='+encodeURIComponent('/product/'+d.designCode),out=d.stockStatus==='out';
+ const [notice,setNotice]=useState('');const out=d.stockStatus==='out';
  async function share(){try{if(navigator.share)await navigator.share({title:d.name,url:location.href});else{await navigator.clipboard.writeText(location.href);setNotice('Link copied')}}catch(e){if(!(e instanceof DOMException&&e.name==='AbortError'))setNotice('Copy the address from your browser to share this design.')}}
- const buy=<Link className="btn-primary gap-3" to={out?'/shop/'+d.category+'?stockStatus=in':signedOut}>{out?'Enquire for similar':'Sign in to buy'}<ArrowRight size={16}/></Link>;
+ const buy=out?<Link className="btn-primary gap-3" to={'/shop/'+d.category+'?stockStatus=in'}>Enquire for similar <ArrowRight size={16}/></Link>:<Buy codes={[d.designCode]}/>;
  return <><p className="crumb"><Link to="/">Home</Link> / <Link to={'/shop/'+d.category}>{d.category}</Link> / {d.name}</p><div className="product-layout">
  <ProductGallery name={d.name} images={[...new Set([d.primaryImage,...(d.gallery??[])])]}/>
  <section className="product-copy"><p className="eyebrow">{d.category} collection</p><h1>{d.name}</h1><p className="design-code">{d.designCode}</p><p className="product-intro">{d.description}</p>
