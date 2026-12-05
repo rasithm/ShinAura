@@ -1,3 +1,4 @@
+import {catalogue} from './routes/catalogue.js';
 import express from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
@@ -17,7 +18,7 @@ app.use((req,res,next)=>{
 app.use(express.json({limit:'100kb'}));
 function unsafe(value:unknown):boolean{return !!value&&typeof value==='object'&&Object.entries(value).some(([k,v])=>k.startsWith('$')||k.includes('.')||unsafe(v))}
 app.use((req,res,next)=>{if(unsafe(req.body)||unsafe(req.query)){res.status(400).json({error:{code:'VALIDATION',message:'Invalid input'}});return}next()});
-app.use('/api/v1',healthRouter);
+app.use('/api/v1',healthRouter,catalogue);
 app.get('/api/v1/config',(_req,res)=>res.json({ownerWhatsAppNumber:env.OWNER_WHATSAPP_NUMBER,publicPhoneDisplay:env.PUBLIC_PHONE_DISPLAY,instagramHandle:env.INSTAGRAM_HANDLE}));
 app.use((_req,res)=>{res.status(404).json({error:{code:'NOT_FOUND',message:'Route not found'}})});
 app.use((err:unknown,_req:express.Request,res:express.Response,_next:express.NextFunction)=>{
