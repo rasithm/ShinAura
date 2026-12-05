@@ -1,3 +1,4 @@
+import Profile from './pages/Profile';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import PromoStrip from './components/PromoStrip';
 import Header from './components/layout/Header';
@@ -19,6 +20,7 @@ export default function App() {
       <div className="flex-1">
         <PageBoundary key={location.pathname}><Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/profile" element={<Profile/>}/>
           <Route path="/signin" element={<SignIn/>}/>
           <Route path="/product/:code" element={<Product />} />
           <Route path="/shop/:category" element={<Listing />} />

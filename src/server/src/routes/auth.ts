@@ -14,13 +14,13 @@ const identity=z.object({email,phone}).strict(),password=z.string().min(8).max(7
 const verify=identity.extend({fullName:z.string().trim().min(2).max(80),password,emailCode:code,phoneCode:code,address:z.string().trim().max(300).optional(),pincode:z.string().regex(/^\d{6}$/).optional()});
 const issue=(res:Response,status:number,code:string,message:string)=>res.status(status).json({error:{code,message}});
 export const handler=(fn:(req:Request,res:Response)=>Promise<unknown>):RequestHandler=>(req,res,next)=>{fn(req,res).catch(e=>{if(e instanceof z.ZodError)issue(res,400,'VALIDATION','Check the information entered');else if(e?.code===11000)issue(res,409,'CONFLICT','Account unavailable');else next(e)})};
-function limiter(limit:number,windowMs:number,keyGenerator?: (req:Request)=>string){return rateLimit({limit,windowMs,keyGenerator,standardHeaders:'draft-7',legacyHeaders:false,message:{error:{code:'RATE_LIMITED',message:'Please try again later'}}})}
+export function limiter(limit:number,windowMs:number,keyGenerator?: (req:Request)=>string){return rateLimit({limit,windowMs,keyGenerator,standardHeaders:'draft-7',legacyHeaders:false,message:{error:{code:'RATE_LIMITED',message:'Please try again later'}}})}
 const normalize=(v:unknown)=>String(v??'').trim().toLowerCase().slice(0,254);
 const otpLimit=limiter(3,600000,req=>digest(normalize(req.body?.email)));
-const makeCode=()=>String(randomInt(1000000)).padStart(6,'0');
+export const makeCode=()=>String(randomInt(1000000)).padStart(6,'0');
 const hashCode=(key:string,value:string)=>createHmac('sha256',env.JWT_SECRET).update(key+'|'+value).digest('hex');
-async function challenge(key:string,value:string){await Otp.findOneAndUpdate({challengeKey:key},{$set:{challengeKey:key,codeHash:hashCode(key,value),expiresAt:new Date(Date.now()+600000),attempts:0}},{upsert:true})}
-async function consume(key:string,value:string){
+export async function challenge(key:string,value:string){await Otp.findOneAndUpdate({challengeKey:key},{$set:{challengeKey:key,codeHash:hashCode(key,value),expiresAt:new Date(Date.now()+600000),attempts:0}},{upsert:true})}
+export async function consume(key:string,value:string){
  const doc=await Otp.findOneAndUpdate({challengeKey:key,attempts:{$lt:5},expiresAt:{$gt:new Date()}},{$inc:{attempts:1}}).select('+codeHash');
  if(!doc?.codeHash||!timingSafeEqual(Buffer.from(doc.codeHash),Buffer.from(hashCode(key,value))))return false;
  return (await Otp.deleteOne({_id:doc._id,codeHash:doc.codeHash})).deletedCount===1

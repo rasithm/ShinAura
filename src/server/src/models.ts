@@ -5,7 +5,7 @@ export const categories=['gold','diamond','polki','gemstone','silver'] as const;
 export const User=model('User',new Schema({
  email:{type:String,required:true,lowercase:true,trim:true,unique:true},fullName:{type:String,required:true},phone:{type:String,unique:true,sparse:true},
  passwordHash:{type:String,required:true,select:false},emailVerified:{type:Boolean,default:false},phoneVerified:{type:Boolean,default:false},
- address:String,pincode:String,aadhaar:{cloudinaryPublicId:String,uploadedAt:Date,maskedLast4:String},loginEnabled:{type:Boolean,default:true},
+ address:String,pincode:String,aadhaar:{format:String,cloudinaryPublicId:String,uploadedAt:Date,maskedLast4:String},loginEnabled:{type:Boolean,default:true},
  role:{type:String,enum:['customer','admin'],default:'customer'},lastLoginAt:Date
 },options));
 const expiring={type:Date,required:true,expires:0};
