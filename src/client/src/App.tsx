@@ -1,3 +1,4 @@
+import Saved from './pages/Saved';
 import Profile from './pages/Profile';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import PromoStrip from './components/PromoStrip';
@@ -20,6 +21,7 @@ export default function App() {
       <div className="flex-1">
         <PageBoundary key={location.pathname}><Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/likes" element={<Saved kind="likes"/>}/><Route path="/card" element={<Saved kind="card"/>}/>
           <Route path="/profile" element={<Profile/>}/>
           <Route path="/signin" element={<SignIn/>}/>
           <Route path="/product/:code" element={<Product />} />

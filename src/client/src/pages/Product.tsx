@@ -1,3 +1,4 @@
+import {useLists} from '../lib/lists';
 import {useEffect,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
 import {ArrowRight,Heart,Share2} from 'lucide-react';
@@ -16,6 +17,7 @@ function Recent({design}:{design:Design}){
  return items.length?<section className="product-related"><h2>Recently viewed</h2><div className="catalogue-grid">{items.map(d=><DesignCard key={d.designCode} design={d}/>)}</div></section>:null
 }
 function Detail({design:d}:{design:Design}){
+ const lists=useLists();
  const similar=useCatalogue<{items:Design[]}>('designs/'+encodeURIComponent(d.designCode)+'/similar');
  const [notice,setNotice]=useState('');const signedOut='/signin?returnTo='+encodeURIComponent('/product/'+d.designCode),out=d.stockStatus==='out';
  async function share(){try{if(navigator.share)await navigator.share({title:d.name,url:location.href});else{await navigator.clipboard.writeText(location.href);setNotice('Link copied')}}catch(e){if(!(e instanceof DOMException&&e.name==='AbortError'))setNotice('Copy the address from your browser to share this design.')}}
@@ -24,8 +26,8 @@ function Detail({design:d}:{design:Design}){
  <ProductGallery name={d.name} images={[...new Set([d.primaryImage,...(d.gallery??[])])]}/>
  <section className="product-copy"><p className="eyebrow">{d.category} collection</p><h1>{d.name}</h1><p className="design-code">{d.designCode}</p><p className="product-intro">{d.description}</p>
  <dl className="design-specs">{[['Metal',d.metal],['Stone',d.stone],['Occasion',d.occasion]].filter(([,v])=>v&&v!=='None').map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
- {out&&<p className="mb-3 text-sm">Out of stock</p>}<div className="buy-actions">{buy}<Link className="round-control" aria-label="Like design" to={signedOut}><Heart size={17}/></Link><button className="round-control" aria-label="Share design" onClick={share}><Share2 size={17}/></button></div><p role="status">{notice}</p>
- <details><summary>Design details</summary><p>{d.productType} · {d.metal}. {d.customisable?'Personal variations are available through the studio.':''}</p></details><details><summary>Care guide</summary><p>{d.careNotes}</p></details></section></div>
+ {out&&<p className="mb-3 text-sm">Out of stock</p>}<div className="buy-actions">{buy}<button className="round-control" aria-label="Like design" aria-pressed={lists.items.likes.some(i=>i.designCode===d.designCode)} onClick={()=>lists.toggle('likes',d)}><Heart size={17}/></button><button className="round-control" aria-label="Share design" onClick={share}><Share2 size={17}/></button></div><p role="status">{notice}</p>
+ <button className="text-link" disabled={lists.busy} onClick={()=>lists.toggle('card',d)}>{lists.items.card.some(i=>i.designCode===d.designCode)?'Remove from card':'Add to card'}</button>{lists.error&&<p role="alert">{lists.error}</p>}<details><summary>Design details</summary><p>{d.productType} · {d.metal}. {d.customisable?'Personal variations are available through the studio.':''}</p></details><details><summary>Care guide</summary><p>{d.careNotes}</p></details></section></div>
  {similar.data?.items.length?<section className="product-related"><h2>Similar designs</h2><div className="catalogue-grid">{similar.data.items.slice(0,4).map(item=><DesignCard key={item.designCode} design={item}/>)}</div></section>:null}
  <Recent design={d}/><div className="mobile-buy"><span>{d.name}</span>{buy}</div></>
 }

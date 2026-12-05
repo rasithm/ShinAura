@@ -1,3 +1,4 @@
+import {ListsProvider} from './lib/lists';
 import {AccountProvider} from './lib/account';
 import '@fontsource-variable/cormorant-garamond/wght.css';
 import '@fontsource-variable/montserrat/wght.css';
@@ -11,7 +12,7 @@ import './styles/index.css';
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <BrowserRouter>
-      <ConfigProvider><AccountProvider><App /></AccountProvider></ConfigProvider>
+      <ConfigProvider><AccountProvider><ListsProvider><App /></ListsProvider></AccountProvider></ConfigProvider>
     </BrowserRouter>
   </React.StrictMode>,
 );

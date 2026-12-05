@@ -1,3 +1,4 @@
+import {useLists} from '../../lib/lists';
 import {useAccount,send} from '../../lib/account';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
@@ -125,6 +126,7 @@ const tools = [
   { name: 'Card', path: '/card', Icon: ShoppingBag },
 ];
 export default function Header() {
+  const {items}=useLists();
   const {user,accept}=useAccount();
   const [accountError,setAccountError]=useState('');
   async function logout(){try{await send('auth/logout',{});accept(null);setPanel('');setSheet('')}catch{setAccountError('Sign out failed. Please try again.')}}
@@ -185,7 +187,7 @@ export default function Header() {
               <Icon size={19} />
               {name}
               {['Likes', 'Card'].includes(name) && (
-                <small aria-label="0 items">0</small>
+                <small>{items[name==='Likes'?'likes':'card'].length}</small>
               )}
             </Link>
           ))}
