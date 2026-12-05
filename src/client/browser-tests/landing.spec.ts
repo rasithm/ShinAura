@@ -6,6 +6,7 @@ for (const width of [390, 768, 1440]) {
     page.on('pageerror', e => errors.push(e.message));
     page.on('console', m => { if (m.type() === 'error') errors.push(m.text()) });
     await page.setViewportSize({ width, height: width === 390 ? 844 : 960 });
+    await page.emulateMedia({reducedMotion:'reduce'});
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await page.evaluate(async () => { await document.fonts.ready; await Promise.all(Array.from(document.images, async img => {img.loading='eager'; await img.decode()})) });
@@ -16,6 +17,7 @@ for (const width of [390, 768, 1440]) {
     if (process.env.SHINAURA_CAPTURE) {
       const dir = '../../planning/screenshots/' + process.env.SHINAURA_CAPTURE;
       mkdirSync(dir, {recursive:true});
+      if (process.env.SHINAURA_CAPTURE === 'T06') await page.screenshot({path:dir+'/'+width+'-viewport.png',animations:'disabled'});
       await page.screenshot({path: dir + '/' + width + '.png', fullPage:true, animations:'disabled'});
     }
     expect(errors).toEqual([]);

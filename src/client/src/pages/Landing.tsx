@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -9,6 +9,9 @@ import {
 import { collections, collectionPath } from '../lib/collections';
 import { demoImage } from '../lib/images';
 import '../styles/landing.css';
+import '../styles/stories.css';
+import LatestDesigns from '../components/LatestDesigns';
+import StudioStory from '../components/StudioStory';
 
 const slides = [
   {
@@ -30,11 +33,23 @@ const slides = [
 function Hero() {
   const [index, setIndex] = useState(0),
     slide = slides[index];
+  const hero = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const timer = setInterval(() => {
+      if (
+        !document.hidden &&
+        !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        !hero.current?.matches(':focus-within, :hover')
+      )
+        setIndex((i) => (i + 1) % slides.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
   function move(delta: number) {
     setIndex((i) => (i + delta + slides.length) % slides.length);
   }
   return (
-    <section className="studio-hero" aria-label="ShinAura studio">
+    <section ref={hero} className="studio-hero" aria-label="ShinAura studio">
       <div className="hero-copy">
         <p className="eyebrow flex items-center gap-3">
           <span className="h-px w-8 bg-gold" />
@@ -58,11 +73,7 @@ function Hero() {
         </div>
       </div>
       <figure className="hero-photo">
-        <img
-          key={slide.image}
-          src={demoImage(slide.image)}
-          alt={slide.alt}
-        />
+        <img key={slide.image} src={demoImage(slide.image)} alt={slide.alt} />
         <figcaption>
           <span aria-live="polite">{slide.label}</span>
           <div>
@@ -117,6 +128,8 @@ export default function Landing() {
           ))}
         </ul>
       </section>
+      <LatestDesigns />
+      <StudioStory />
     </main>
   );
 }
