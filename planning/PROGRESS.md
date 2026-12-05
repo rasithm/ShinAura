@@ -9,8 +9,8 @@
 - T07: passed — build, lint, typecheck and four serial tests. Commit: 0610c21.
 - T08: passed — build, lint, typecheck and five serial tests. Commit: ea5bf11.
 - T09: passed — build, typecheck, lint, 2 unit and 11 browser tests. Commit: bf335b0.
-- T10: passed — typecheck, build, lint and two live gallery browser tests. Commit: previous task HEAD.
-- T11: pending
+- T10: passed — typecheck, build, lint and two live gallery browser tests. Commit: e48b3e9.
+- T11: passed — typecheck, build, lint and static-page browser checks at 390px and 1440px. Mobile retry used the production preview. Commit: 3538815.
 - T12: pending
 - T13: pending
 - T14: pending
