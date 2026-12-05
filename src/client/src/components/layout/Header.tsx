@@ -1,3 +1,4 @@
+import {useAccount,send} from '../../lib/account';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
@@ -124,6 +125,10 @@ const tools = [
   { name: 'Card', path: '/card', Icon: ShoppingBag },
 ];
 export default function Header() {
+  const {user,accept}=useAccount();
+  const [accountError,setAccountError]=useState('');
+  async function logout(){try{await send('auth/logout',{});accept(null);setPanel('');setSheet('')}catch{setAccountError('Sign out failed. Please try again.')}}
+  const accountLinks=user?<><Link to="/profile">My profile</Link><Link to="/likes">Likes</Link><Link to="/card">Card</Link><button onClick={logout}>Sign out</button>{accountError&&<p role="alert">{accountError}</p>}</>:<><Link to="/signin">Sign in</Link><Link to="/signin?tab=register">Sign up</Link></>;
   const [panel, setPanel] = useState(''),
     [sheet, setSheet] = useState('');
   const header = useRef<HTMLElement>(null);
@@ -259,8 +264,7 @@ export default function Header() {
       )}
       {panel === 'Profile' && (
         <div className="profile-menu">
-          <Link to="/signin">Sign in</Link>
-          <Link to="/signin?tab=register">Sign up</Link>
+          {accountLinks}
         </div>
       )}
       {sheet && (
@@ -280,7 +284,7 @@ export default function Header() {
                   {t.name}
                 </Link>
               ))}
-              <Link to="/signin">Sign in</Link>
+              {accountLinks}
             </div>
           )}
         </Modal>

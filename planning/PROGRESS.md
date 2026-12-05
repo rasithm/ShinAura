@@ -11,8 +11,8 @@
 - T09: passed — build, typecheck, lint, 2 unit and 11 browser tests. Commit: bf335b0.
 - T10: passed — typecheck, build, lint and two live gallery browser tests. Commit: e48b3e9.
 - T11: passed — typecheck, build, lint and static-page browser checks at 390px and 1440px. Mobile retry used the production preview. Commit: 3538815.
-- T12: passed — typecheck, build, lint and 7 serial tests; isolated Atlas cleanup passed. Commit: previous task HEAD.
-- T13: pending
+- T12: passed — typecheck, build, lint and 7 serial tests; isolated Atlas cleanup passed. Commit: b82586e.
+- T13: passed — typecheck, build, lint and 2 browser tests at 390 and 1440px. Commit: previous task HEAD.
 - T14: pending
 - T15: pending
 - T16: pending

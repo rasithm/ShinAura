@@ -2,6 +2,7 @@ import { Route, Routes, useLocation } from 'react-router-dom';
 import PromoStrip from './components/PromoStrip';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
+import SignIn from './pages/SignIn';
 import StudioPage from './pages/StudioPage';
 import { PageBoundary } from './components/PageBoundary';
 import './styles/info.css';
@@ -18,6 +19,7 @@ export default function App() {
       <div className="flex-1">
         <PageBoundary key={location.pathname}><Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/signin" element={<SignIn/>}/>
           <Route path="/product/:code" element={<Product />} />
           <Route path="/shop/:category" element={<Listing />} />
           <Route path="*" element={<StudioPage />} />
