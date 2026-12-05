@@ -1,0 +1,25 @@
+import {afterAll,afterEach,beforeAll,expect,test,vi} from 'vitest';
+import request from 'supertest';
+import {openTestDatabase,clearTestData,closeTestDatabase} from './database';
+import '../src/models';
+import {safeReturnTo} from '../src/lib/returnTo';
+const captures:string[]=[];
+vi.mock('../src/lib/delivery',()=>({deliverEmail:async (_email:string,code:string)=>{captures.push(code)},deliverPhone:async (_phone:string,code:string)=>{captures.push(code)}}));
+beforeAll(openTestDatabase);afterEach(clearTestData);afterAll(closeTestDatabase);
+test('redirects remain local',()=>{expect(safeReturnTo('//other.test')).toBe('/');expect(safeReturnTo('/product/SA-G-001')).toBe('/product/SA-G-001');expect(safeReturnTo('/\\other.test')).toBe('/')});
+test('CSRF, verification, revocable login and password reset',async()=>{
+ Object.assign(process.env,{JWT_SECRET:'local-test-signing-material-at-least-32-bytes',SMTP_HOST:'example.test',SMTP_PORT:'587',SMTP_USER:'test',SMTP_PASS:'test',SMTP_FROM:'test@example.test',CLIENT_ORIGIN:'http://localhost:5173',OWNER_WHATSAPP_NUMBER:'10000000000'});
+ const {app}=await import('../src/app');const agent=request.agent(app),csrf={Origin:'http://localhost:5173','X-Requested-With':'ShinAura'};
+ const identity={email:'guest@example.test',phone:'+12025550123'},password='Sample!Case94';
+ expect((await agent.post('/api/v1/auth/register/start').send(identity)).status).toBe(403);
+ expect((await agent.post('/api/v1/auth/register/start').set(csrf).send(identity)).status).toBe(200);
+ const profile={...identity,password,fullName:'Example Visitor',emailCode:captures[0],phoneCode:captures[1]};
+ expect((await agent.post('/api/v1/auth/register/verify').set(csrf).send(profile)).status).toBe(201);
+ expect((await agent.get('/api/v1/auth/me')).body.missingFields).toContain('address');
+ expect((await agent.post('/api/v1/auth/logout').set(csrf)).status).toBe(204);
+ expect((await agent.get('/api/v1/auth/me')).status).toBe(401);
+ expect((await agent.post('/api/v1/auth/login').set(csrf).send({identifier:identity.email,password})).status).toBe(200);
+ await agent.post('/api/v1/auth/password/reset/start').set(csrf).send({email:identity.email});
+ expect((await agent.post('/api/v1/auth/password/reset/verify').set(csrf).send({email:identity.email,emailCode:captures.at(-1),password:'Different!Choice42'})).status).toBe(200);
+ expect((await agent.get('/api/v1/auth/me')).status).toBe(401);
+});

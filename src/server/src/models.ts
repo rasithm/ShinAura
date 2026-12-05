@@ -10,7 +10,7 @@ export const User=model('User',new Schema({
 },options));
 const expiring={type:Date,required:true,expires:0};
 export const Session=model('Session',new Schema({userId:{...ref('User'),index:true},tokenHash:{type:String,unique:true,required:true,select:false},expiresAt:expiring,revokedAt:Date},options));
-export const Otp=model('Otp',new Schema({userId:ref('User'),channel:{type:String,enum:['email','phone']},purpose:String,codeHash:{type:String,select:false},attempts:{type:Number,default:0},expiresAt:expiring},options));
+export const Otp=model('Otp',new Schema({challengeKey:{type:String,unique:true,required:true},codeHash:{type:String,required:true,select:false},attempts:{type:Number,default:0},expiresAt:expiring},options));
 const designSchema=new Schema({
  designCode:{type:String,required:true,unique:true},name:{type:String,required:true},category:{type:String,enum:categories,required:true},
  metal:String,stone:String,occasion:String,gender:String,productType:String,description:String,careNotes:String,customisable:{type:Boolean,default:true},

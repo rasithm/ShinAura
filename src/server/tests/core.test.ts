@@ -17,7 +17,7 @@ test('repeat seed preserves designs and stores a hashed admin password',async()=
  expect(admin?.role).toBe('admin');expect(await bcrypt.compare(credentials.password,admin!.passwordHash)).toBe(true);
 },60000);
 test('public config allowlist and mutation protections',async()=>{
- Object.assign(process.env,{SMTP_HOST:'smtp.example.test',SMTP_PORT:'587',SMTP_USER:'test',SMTP_PASS:'test',SMTP_FROM:'test@example.test',OWNER_WHATSAPP_NUMBER:'10000000000'});
+ Object.assign(process.env,{JWT_SECRET:'integration-only-signing-secret-32-bytes',SMTP_HOST:'smtp.example.test',SMTP_PORT:'587',SMTP_USER:'test',SMTP_PASS:'test',SMTP_FROM:'test@example.test',OWNER_WHATSAPP_NUMBER:'10000000000'});
  const {app}=await import('../src/app');const response=await request(app).get('/api/v1/config');
  expect(response.status).toBe(200);expect(response.body.ownerWhatsAppNumber).toBe(process.env.OWNER_WHATSAPP_NUMBER);expect(response.body).not.toHaveProperty('SMTP_PASS');
  expect((await request(app).post('/api/v1/missing')).status).toBe(403);
