@@ -11,6 +11,7 @@ import './styles/info.css';
 import Product from './pages/Product';
 import Listing from './pages/Listing';
 import Landing from './pages/Landing';
+import Custom from './pages/Custom';
 
 export default function App() {
   const location = useLocation();
@@ -21,6 +22,7 @@ export default function App() {
       <div className="flex-1">
         <PageBoundary key={location.pathname}><Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/custom" element={<Custom />} />
           <Route path="/likes" element={<Saved kind="likes"/>}/><Route path="/card" element={<Saved kind="card"/>}/>
           <Route path="/profile" element={<Profile/>}/>
           <Route path="/signin" element={<SignIn/>}/>

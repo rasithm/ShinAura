@@ -88,3 +88,5 @@ Read when: checking whether a requirement is already decided.
 - D42. Images: use the existing demo set in src/client/public/images/demo/ (26 WebP + manifest) for every slot. Logo: src/client/public/images/demo/brand/shinaura-monogram.webp and shinaura-wordmark.webp (business card in assets/brand/business-card.pdf). Never wait for photos. The owner replaces images later; keep file names stable and every image behind one helper so replacement needs no code change.
 
 - D43. Seed script (idempotent, npm run seed in src/server): creates the admin account (email from ADMIN_SEED_EMAIL, password from ADMIN_SEED_PASSWORD in .env; ask only if absent), settings, landing content, and about 24 demo designs across gold, diamond, polki, gemstone, silver using the demo images as local URLs, so the whole site works with no manual data entry.
+
+- D44. Only signed-in customers see the custom request weight field. The required reference image is previewed on-device and attached by the customer in WhatsApp.

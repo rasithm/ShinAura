@@ -1,0 +1,6 @@
+import {test,expect} from '@playwright/test';import {admit,evidence} from './evidence';
+for(const width of [390,1440])test('custom request stores only form text '+width,async({page})=>{
+ await page.setViewportSize({width,height:width===390?844:960});await admit(page);await page.route(/\/api\/v1\/(likes|card)$/,r=>r.fulfill({json:{items:[]}}));await page.goto('/custom');await expect(page.getByLabel('Jewellery type')).toBeVisible();await evidence(page,width,'T17');
+ await page.getByLabel('Jewellery type').fill('Ring');await page.getByLabel('Desired weight (g)').fill('6');await page.getByLabel('Your idea').fill('A fine floral band');
+ await page.getByLabel('Reference image',{exact:true}).setInputFiles('public/images/demo/brand/shinaura-monogram.webp');await expect(page.getByAltText('Your reference preview')).toBeVisible();await page.route('**/api/v1/custom-requests',async r=>{expect(Object.keys(r.request().postDataJSON()).sort()).toEqual(['description','gramsRequested','jewelleryType','metal']);await r.fulfill({status:201,json:{waUrl:'https://wa.me/',summaryText:'Sample request'}})});await page.getByRole('button',{name:'Save request'}).click();await expect(page.getByRole('link',{name:'Open WhatsApp'})).toBeVisible()
+});

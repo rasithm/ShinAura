@@ -16,7 +16,7 @@
 - T14: passed — both builds, lint, typechecks, 8 serial backend tests and 2 responsive tests; private upload SDK mocked. Commit: c1b9b36.
 - T15: passed — both builds, typechecks, lint, 9 serial backend and 2 responsive browser tests. Commit: 94bb6fd.
 - T16: passed — backend typecheck/build/lint and transaction test; client gate and responsive captures recovered from checkpoint 9d5d2f2.
-- T17: pending
+- T17: passed. Client and server typecheck, build and lint passed. One guarded Atlas test and two Playwright tests passed, zero skipped.
 - T18: pending
 - T19: pending
 - T20: pending
@@ -33,3 +33,10 @@
 - catalogue.css 2; index.css 31; info.css 1; landing.css 218; navigation.css 134; product.css 1; stories.css 195 (before trial).
 - Mobile navigation button: byte-identical page, focus, hover and disabled captures at 390/1440 under reduced motion; no loading or error state.
 - Typecheck, build, lint and four browser tests passed. Use Tailwind for new components and keep conversions task-scoped.
+
+## T17 user-flow checkpoint
+- Auth, profile, likes and saved-card gates passed in T12�T15.
+- T16 verified server-generated WhatsApp enquiry links.
+- T17 verified text persistence, multipart refusal and the default priority threshold in the guarded test database.
+- Browser tests used a local image preview and intercepted the JSON submission at 390px and 1440px. Captures are under planning/screenshots/T17/.
+- Live WhatsApp delivery and a single integrated browser journey remain unverified.
