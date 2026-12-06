@@ -1,3 +1,4 @@
+import {adminUsers} from './admin-users.js';
 import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import { z } from 'zod';
@@ -34,3 +35,5 @@ admin.get('/dashboard',handler(async(req,res)=>{
  ]);
  return res.json({users,complete,enquiries,requests});
 }));
+
+admin.use('/users',adminUsers);
