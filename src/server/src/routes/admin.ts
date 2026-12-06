@@ -1,3 +1,4 @@
+import {adminProducts} from './admin-products.js';
 import {adminUsers} from './admin-users.js';
 import { Router } from 'express';
 import bcrypt from 'bcryptjs';
@@ -37,3 +38,5 @@ admin.get('/dashboard',handler(async(req,res)=>{
 }));
 
 admin.use('/users',adminUsers);
+
+admin.use('/products',adminProducts);

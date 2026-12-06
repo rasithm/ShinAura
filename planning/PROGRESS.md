@@ -18,8 +18,8 @@
 - T16: passed — backend typecheck/build/lint and transaction test; client gate and responsive captures recovered from checkpoint 9d5d2f2.
 - T17: passed (1fc4eed). Client and server typecheck, build and lint passed. One guarded Atlas test and two Playwright tests passed, zero skipped.
 - T18: passed (7df48d8). Both typechecks, builds and lint passed. Two guarded API tests and two dashboard browser tests passed with zero skipped. Screenshots in planning/screenshots/T18.
-- T19: passed. Both typechecks, builds and lint passed. One guarded API test and two responsive tests passed. Document signing mocked, audit and session revocation verified. Screenshots in planning/screenshots/T19.
-- T20: pending
+- T19: passed (5f4819f). Both typechecks, builds and lint passed. One guarded API test and two responsive tests passed. Document signing mocked, audit and session revocation verified. Screenshots in planning/screenshots/T19.
+- T20: passed. Builds, lint and typechecks passed. One guarded API and two browser tests passed. Soft deletion and Cloudinary cleanup retry tested with a mock. Screenshots in planning/screenshots/T20.
 - T21: pending
 - T22: pending
 - T23: pending

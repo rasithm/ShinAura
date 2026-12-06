@@ -8,3 +8,9 @@ export async function uploadIdentity(bytes:Buffer){
 }
 export async function removeIdentity(id:string){await cloud.uploader.destroy(id,{type:'authenticated',resource_type:'image',invalidate:true})}
 export function signedIdentity(id:string,format:string){return cloud.utils.private_download_url(id,format,{type:'authenticated',resource_type:'image',expires_at:Math.floor(Date.now()/1000)+300})}
+
+export async function removeDesignImage(id:string){
+ if(!id.startsWith('shinaura/designs/'))throw Error('Unrecognised design asset');
+ const result=await cloud.uploader.destroy(id,{resource_type:'image',invalidate:true});
+ if(!['ok','not found'].includes(result.result))throw Error('Image removal unavailable');
+}
