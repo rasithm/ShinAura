@@ -15,7 +15,7 @@ const designSchema=new Schema({
  designCode:{type:String,required:true,unique:true},name:{type:String,required:true},category:{type:String,enum:categories,required:true},
  metal:String,stone:String,occasion:String,gender:String,productType:String,description:String,careNotes:String,customisable:{type:Boolean,default:true},
  stockStatus:{type:String,enum:['in','out'],default:'in'},visibility:{type:String,enum:['visible','invisible','draft'],default:'draft'},deletedAt:{type:Date,default:null},
- primaryImage:{type:String,required:true},hoverImage:String,gallery:{type:[String],validate:(v:string[])=>v.length<=6},cloudinaryIds:[String],
+ primaryImage:{type:String,required:true},hoverImage:String,gallery:{type:[String],validate:(v:string[])=>v.length<=6},cloudinaryIds:[String],pendingMedia:[String],
  likeCount:{type:Number,default:0},orderCount:{type:Number,default:0}
 },options);
 designSchema.index({visibility:1,deletedAt:1,category:1,createdAt:-1});

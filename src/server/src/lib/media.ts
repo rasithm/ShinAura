@@ -14,3 +14,12 @@ export async function removeDesignImage(id:string){
  const result=await cloud.uploader.destroy(id,{resource_type:'image',invalidate:true});
  if(!['ok','not found'].includes(result.result))throw Error('Image removal unavailable');
 }
+
+export function uploadDesignImage(bytes:Buffer){
+ return new Promise<{id:string;url:string}>((resolve,reject)=>{
+ cloud.uploader.upload_stream({public_id:'shinaura/designs/'+randomUUID(),resource_type:'image',overwrite:false,format:'webp',transformation:[{width:1200,height:1500,crop:'limit'}]},(error,result)=>{
+ if(error||!result)reject(Error('Design image upload unavailable'));
+ else resolve({id:result.public_id,url:result.secure_url});
+ }).end(bytes);
+ });
+}

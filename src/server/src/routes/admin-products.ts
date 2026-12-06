@@ -1,3 +1,4 @@
+import {editor} from './design-editor.js';
 import {Router} from 'express';
 import {z} from 'zod';
 import {Design,AuditLog,categories} from '../models.js';
@@ -39,8 +40,10 @@ adminProducts.delete('/:id',handler(async(req,res)=>{
  })}finally{await session.endSession()}
  const design=await Design.findById(_id);
  if(!design)return res.sendStatus(404);
- for(const asset of design.cloudinaryIds){
- await removeDesignImage(asset);await Design.updateOne({_id},{$pull:{cloudinaryIds:asset}});
+ for(const asset of new Set([...design.cloudinaryIds,...design.pendingMedia])){
+ await removeDesignImage(asset);await Design.updateOne({_id},{$pull:{cloudinaryIds:asset,pendingMedia:asset}});
  }
  return res.sendStatus(204);
 }));
+
+adminProducts.use(editor);

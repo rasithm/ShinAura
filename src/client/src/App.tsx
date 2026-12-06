@@ -1,3 +1,4 @@
+import DesignEditor from './pages/DesignEditor';
 import AdminProducts from './pages/AdminProducts';
 import {AdminUser,AdminUsers} from './pages/AdminUsers';
 import {AdminLogin,AdminShell,Dashboard} from './pages/Admin';
@@ -25,6 +26,8 @@ export default function App() {
       <div className="flex-1">
         <PageBoundary key={location.pathname}><Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/admin/designs/new" element={<AdminShell><DesignEditor/></AdminShell>}/>
+          <Route path="/admin/designs/:id/edit" element={<AdminShell><DesignEditor/></AdminShell>}/>
           <Route path="/admin/designs" element={<AdminShell><AdminProducts/></AdminShell>}/>
           <Route path="/admin/users" element={<AdminShell><AdminUsers/></AdminShell>}/>
           <Route path="/admin/users/:id" element={<AdminShell><AdminUser/></AdminShell>}/>
