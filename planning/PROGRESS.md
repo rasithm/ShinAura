@@ -27,3 +27,9 @@
 - T25: pending
 - T26: pending
 - T27: pending
+
+## Tailwind pre-flight
+- Client content globs, PostCSS, directives, design palette, fonts, radii and shadows verified.
+- catalogue.css 2; index.css 31; info.css 1; landing.css 218; navigation.css 134; product.css 1; stories.css 195 (before trial).
+- Mobile navigation button: byte-identical page, focus, hover and disabled captures at 390/1440 under reduced motion; no loading or error state.
+- Typecheck, build, lint and four browser tests passed. Use Tailwind for new components and keep conversions task-scoped.

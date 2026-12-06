@@ -28,10 +28,6 @@
   text-transform: uppercase;
   letter-spacing: 0.22em;
 }
-.nav-icon {
-  padding: 8px;
-  color: theme(colors.maroon);
-}
 .nav-tool,
 .house-header nav button {
   display: inline-flex;

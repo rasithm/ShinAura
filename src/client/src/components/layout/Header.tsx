@@ -1,3 +1,4 @@
+import type {ComponentProps} from 'react';
 import {useLists} from '../../lib/lists';
 import {useAccount,send} from '../../lib/account';
 import { useEffect, useRef, useState } from 'react';
@@ -125,6 +126,7 @@ const tools = [
   { name: 'Likes', path: '/likes', Icon: Heart },
   { name: 'Card', path: '/card', Icon: ShoppingBag },
 ];
+function MobileNavButton(props:ComponentProps<'button'>){return <button type="button" className="p-2 text-maroon lg:hidden" {...props}/>}
 export default function Header() {
   const {items}=useLists();
   const {user,accept}=useAccount();
@@ -165,13 +167,12 @@ export default function Header() {
       }}
     >
       <div className="frame flex items-center justify-between gap-4 py-3">
-        <button
-          className="nav-icon lg:hidden"
+        <MobileNavButton
           aria-label="Open menu"
           onClick={() => setSheet('Menu')}
         >
           <Menu />
-        </button>
+        </MobileNavButton>
         <Link className="house-logo" to="/" aria-label="ShinAura home">
           <img src={demoImage('brand/shinaura-monogram')} alt="" />
           <span>
@@ -201,13 +202,12 @@ export default function Header() {
             Profile
           </button>
         </div>
-        <button
-          className="nav-icon lg:hidden"
+        <MobileNavButton
           aria-label="Open search"
           onClick={() => setSheet('Search')}
         >
           <Search />
-        </button>
+        </MobileNavButton>
       </div>
       <nav
         aria-label="Collections"
