@@ -14,8 +14,8 @@
 - T12: passed — typecheck, build, lint and 7 serial tests; isolated Atlas cleanup passed. Commit: b82586e.
 - T13: passed — typecheck, build, lint and 2 browser tests at 390 and 1440px. Commit: 2ff4cf2.
 - T14: passed — both builds, lint, typechecks, 8 serial backend tests and 2 responsive tests; private upload SDK mocked. Commit: c1b9b36.
-- T15: passed — both builds, typechecks, lint, 9 serial backend and 2 responsive browser tests. Commit: previous task HEAD.
-- T16: pending
+- T15: passed — both builds, typechecks, lint, 9 serial backend and 2 responsive browser tests. Commit: 94bb6fd.
+- T16: passed — backend typecheck/build/lint and transaction test; client gate and responsive captures recovered from checkpoint 9d5d2f2.
 - T17: pending
 - T18: pending
 - T19: pending
