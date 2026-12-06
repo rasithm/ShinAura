@@ -1,3 +1,4 @@
+import {AdminLogin,AdminShell,Dashboard} from './pages/Admin';
 import Saved from './pages/Saved';
 import Profile from './pages/Profile';
 import { Route, Routes, useLocation } from 'react-router-dom';
@@ -18,10 +19,12 @@ export default function App() {
   return (
     <div className="flex min-h-screen flex-col">
       {location.pathname === '/' && <PromoStrip />}
-      <Header />
+      {!location.pathname.startsWith('/admin') && <Header />}
       <div className="flex-1">
         <PageBoundary key={location.pathname}><Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/admin/login" element={<AdminLogin/>}/>
+          <Route path="/admin" element={<AdminShell><Dashboard/></AdminShell>}/>
           <Route path="/custom" element={<Custom />} />
           <Route path="/likes" element={<Saved kind="likes"/>}/><Route path="/card" element={<Saved kind="card"/>}/>
           <Route path="/profile" element={<Profile/>}/>
@@ -31,7 +34,7 @@ export default function App() {
           <Route path="*" element={<StudioPage />} />
         </Routes></PageBoundary>
       </div>
-      <Footer />
+      {!location.pathname.startsWith('/admin') && <Footer />}
     </div>
   );
 }

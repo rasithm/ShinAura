@@ -1,3 +1,4 @@
+import {admin} from './routes/admin.js';
 import {enquiries} from './routes/enquiries.js';
 import {custom} from './routes/custom.js';
 import {listRouter} from './routes/lists.js';
@@ -26,6 +27,7 @@ function unsafe(value:unknown):boolean{return !!value&&typeof value==='object'&&
 app.use((req,res,next)=>{if(unsafe(req.body)||unsafe(req.query)){res.status(400).json({error:{code:'VALIDATION',message:'Invalid input'}});return}next()});
 app.use('/api/v1/likes',listRouter('likes'));app.use('/api/v1/card',listRouter('card'));
 app.use('/api/v1/enquiries',enquiries);
+app.use('/api/v1/admin',admin);
 app.use('/api/v1/custom-requests',custom);
 app.use('/api/v1/auth',auth);
 app.use('/api/v1/profile',profile);
